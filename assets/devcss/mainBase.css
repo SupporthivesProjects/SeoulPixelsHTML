@@ -17,8 +17,11 @@
 @import url("../../uiframe/css/slick-theme.css");
 
 /* --------- pages CSS --------- */
+@import url("../site-assest/error.css"); 
 @import url("../site-assest/site.css"); 
-@import url("../site-assest/fonts.css"); 
+@import url("../site-assest/home.css"); 
+@import url("../site-assest/account.css"); 
+@import url("../site-assest/commerce.css"); 
 
 /* --------- Developer CSS --------- */
 
@@ -34,25 +37,65 @@
 
 /* ------------font family ---------- */
 
+
+
 @font-face {
-  font-family: 'Satoshi';
-  src: url('../fonts/Satoshi-Regular.otf') format('opentype');
+  font-family: "Gowun Batang";
+  font-weight: 400;
+  font-display: block;
+  src: url(../fonts/gowun-batang-400-latin.woff2) format("woff2");
 }
 @font-face {
-  font-family: 'Satoshi Black';
-  src: url('../fonts/Satoshi-Black.otf') format('opentype');
+  font-family: "Gowun Batang";
+  font-weight: 400;
+  font-display: block;
+  src: url(../fonts/gowun-batang-400-kr.woff2) format("woff2");
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF;
 }
 @font-face {
-  font-family: 'Satoshi Bold';
-  src: url('../fonts/Satoshi-Bold.otf') format('opentype');
+  font-family: "Gowun Batang";
+  font-weight: 700;
+  font-display: block;
+  src: url(../fonts/gowun-batang-700-latin.woff2) format("woff2");
 }
 @font-face {
-  font-family: 'Satoshi Light';
-  src: url('../fonts/Satoshi-Light.otf') format('opentype');
+  font-family: "Gowun Batang";
+  font-weight: 700;
+  font-display: block;
+  src: url(../fonts/gowun-batang-700-kr.woff2) format("woff2");
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF;
 }
 @font-face {
-  font-family: 'Satoshi Medium';
-  src: url('../fonts/Satoshi-Medium.otf') format('opentype');
+  font-family: "Gowun Batang KR";
+  font-weight: 700;
+  font-display: block;
+  src: url(../fonts/gowun-batang-700-kr.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans KR";
+  font-weight: 400;
+  font-display: block;
+  src: url(../fonts/noto-sans-kr-400-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans KR";
+  font-weight: 400;
+  font-display: block;
+  src: url(../fonts/noto-sans-kr-400-kr.woff2) format("woff2");
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF;
+}
+@font-face {
+  font-family: "Noto Sans KR";
+  font-weight: 500;
+  font-display: block;
+  src: url(../fonts/noto-sans-kr-500-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Noto Sans KR";
+  font-weight: 500;
+  font-display: block;
+  src: url(../fonts/noto-sans-kr-500-kr.woff2) format("woff2");
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF;
 }
 
 
