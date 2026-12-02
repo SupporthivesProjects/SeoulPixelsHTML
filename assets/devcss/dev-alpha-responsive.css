@@ -1,0 +1,22 @@
+@media only screen and (max-width: 600px) {
+    .p-mo{
+        padding: 0px 0px;
+    }
+    section{
+        padding: 0px 24px;
+    }
+    html,body{
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+   
+}
+
+@media only screen and (max-width: 600px) {
+  .cols a{
+    font-size: 17px;
+  }
+    
+}
+
