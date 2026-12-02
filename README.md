@@ -15,7 +15,7 @@ QA - Parth/Shailesh<br>
 
 # Project Task Allocation
 
-| Team Member | Assigned Pages / Responsibilities |
+| Team Member | Assigned Pages / Responsibilities | Email Template |
 |---|---|
 | Vijay | Header, Footer, Login, Register, Reset, Forgot, All modal & Popup|
 | Rahul | HomePage, About Us, All modal & Popup |
@@ -23,7 +23,7 @@ QA - Parth/Shailesh<br>
 | Tirthak | FAQ, Contact, Shop list, All modal & Popup |
 | Saakshi C | Cart, Checkout, Checkout Success/Failed, All modal & Popup |
 | Sakshi K | Dashboard, All modal & Popup |
-| Diksha | Cookie Policy, Error, All modal & Popup |
+| Diksha | Cookie Policy, Error, All modal & Popup | Email Template 
 
 
 ## Common Project Responsibilities
