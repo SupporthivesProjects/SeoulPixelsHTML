@@ -16,7 +16,7 @@ QA - Parth/Shailesh<br>
 # Project Task Allocation
 
 | Team Member | Assigned Pages / Responsibilities | Email Template |
-|---|---|
+|---|---|---|
 | Vijay | Header, Footer, Login, Register, Reset, Forgot, All modal & Popup|
 | Rahul | HomePage, About Us, All modal & Popup |
 | Dhiraj | Product Detail, Product Service, All modal & Popup |
