@@ -72,9 +72,9 @@
         <script src="uiframe/js/flickity.pkgd.min.js"></script>   
         <script src="uiframe/js/aos.js"></script>
         <script src="./uiframe/js/home-js.js"></script>
-        <script src="/assets/site-assest/catalogue.js"></script>
-        <!-- <script src="/assets/site-assest/site.js"></script> -->
-        <!-- <script src="./assets/site-assest/home.js"></script> -->
+        <script src="./assets/site-assest/catalogue.js"></script>
+        <script src="./assets/site-assest/site.js"></script>
+        <script src="./assets/site-assest/home.js"></script>
         <script>
             $(document).ready(function () {
             $("#menuBtn").click(function () {
@@ -107,15 +107,15 @@
         </script>
         <script>
             (function () {
-            document.querySelector('.fq-list').addEventListener('click', function (e) {
-                var b = e.target.closest('.fq-q button'); if (!b) return;
-                var row = b.closest('.fq-row'), open = !row.classList.contains('open');
-                row.classList.toggle('open', open);
-                b.setAttribute('aria-expanded', String(open));
-                setTimeout(function () { if (window.sp && sp.remeasure) sp.remeasure(); }, 520);
-            });
+                document.querySelector('.fq-list').addEventListener('click', function (e) {
+                    var b = e.target.closest('.fq-q button'); if (!b) return;
+                    var row = b.closest('.fq-row'), open = !row.classList.contains('open');
+                    row.classList.toggle('open', open);
+                    b.setAttribute('aria-expanded', String(open));
+                    setTimeout(function () { if (window.sp && sp.remeasure) sp.remeasure(); }, 520);
+                });
             })();
-            </script>
+        </script>
         <script>
             const munuBtn = document.querySelector(".nav-burger");
             const clsBtn = document.querySelector(".menu-close");
@@ -147,5 +147,6 @@
                 }
             });
         </script>
+        <span class="icur lt" aria-hidden="true" style="transform: translate3d(149.3px, 456.7px, 0px);"></span>
    </body>
     </html>

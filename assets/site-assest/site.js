@@ -318,7 +318,7 @@
   }
 
   /* smooth scroll: lerp on wheel and trackpad only; touch stays native; reduced motion is static */
-  var smooth = { lerp: 0.085, on: !RM && FINE, y: scrollY, target: scrollY, raf: 0, busy: false };
+  var smooth = { lerp: 0.12, on: false, y: scrollY, target: scrollY, raf: 0, busy: false };
   function canScrollInside(el, dy) {
     for (; el && el !== B && el !== H; el = el.parentElement) {
       var cs = getComputedStyle(el);

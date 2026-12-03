@@ -12,12 +12,11 @@
     <link rel="icon" href="./assets/logos/mark-amber.svg" type="image/svg+xml">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="./assets/favicon-32.png" type="image/png" sizes="32x32">
-    <script>try{if(Date.now()-JSON.parse(sessionStorage.getItem('sp.pt')).t<9000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-in')}catch(e){}</script>
     <link rel="stylesheet" href="./assets/devcss/mainBase.css">
+    <script>try{var n=performance.getEntriesByType('navigation')[0];if(!(n&&n.type==='back_forward')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('door-in')}catch(e){}</script>
     <script>if(location.protocol!=='file:')document.head.appendChild(document.createElement('style')).textContent='@media not (prefers-reduced-motion:reduce){@view-transition{navigation:auto}}'</script>
-
   </head>
-  <body>
+  <body data-page="home" data-no-magpie>
     <header>
       <nav class="nav" aria-label="Main">
       <div class="nav-links">
