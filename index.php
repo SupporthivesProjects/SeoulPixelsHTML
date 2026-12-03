@@ -1,181 +1,158 @@
 <?php include 'includes/header.php'; ?>
 
-<section class="hero o2 index_hero_out" id="top" aria-label="Diggidesert">
-  <div class="o2-tiles index_o2_tiles">
-    <div class="o2-tile a">
-      <div class="o2-clip">
-        <div class="o2-pan"><div class="o2-breathe"><img class="o2-img" src="assets/img/hero-discovery.jpg" width="1536" height="2048" alt="A woman walking across a sunlit square towards an open shop door"></div></div>
-        <div class="o2-haze"><i></i><i></i></div>
-        <div class="o2-ov"></div>
-      </div>
-      <div class="o2-copy">
-        <h1 data-chars style="--d:.75s">Discovery.</h1>
-        <p class="fx" style="--d:1.15s">Search, ads and social that put you in front<br class="desk_none_sk">of people looking for what you sell.</p>
-        <a href="services.php#discovery" class="ul fx index_o2_a" style="--d:1.4s">Shop discovery packages</a>
-      </div>
-    </div>
-    <div class="o2-tile b">
-      <div class="o2-clip">
-        <div class="o2-pan"><div class="o2-breathe"><img class="o2-img" src="assets/img/hero-decision.jpg" width="1536" height="2048" alt="A smiling customer taking a paper shopping bag across a boutique counter"></div></div>
-        <div class="o2-light"></div>
-        <div class="o2-ov"></div>
-      </div>
-      <div class="o2-copy">
-        <h2 data-chars style="--d:.9s">Decision.</h2>
-        <p class="fx" style="--d:1.3s">A website, emails and reviews that make<br>yours the business they pick.</p>
-        <a href="services.php#decision" class="ul fx index_o2_a" style="--d:1.55s">Shop decision packages</a>
-      </div>
-    </div>
-  </div>
-  <button class="cue fx" style="--d:1.9s" id="cue" type="button" aria-label="Scroll to the next section"><svg viewBox="0 0 12 7" fill="none"><path d="M.75.75l5.25 5.25L11.25.75" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<section class="hm-hero" id="hero" aria-labelledby="hm-h1">
+ <div class="hm-art">
+  <div class="hm-layer hm-back" data-d="0.15" data-p="6"></div>
+  <div class="hm-layer hm-mid" data-d="0.35" data-p="14"></div>
+  <div class="hm-ov" aria-hidden="true"></div>
+  <div class="hm-smoke" aria-hidden="true"><i class="s1"></i><i class="s2"></i></div>
+  <div class="hm-petals" id="petals" aria-hidden="true"></div>
+  <div class="hm-layer hm-front" data-d="0.6" data-p="26"></div>
+  <div class="hm-ovtop" aria-hidden="true"></div>
+ </div>
+ <div class="hm-hcloud" aria-hidden="true"><i class="cg"></i><img class="cl k1" src="assets/img/cloud-4.png" width="1200" height="430" alt=""><img class="cl k2" src="assets/img/cloud-2.png" width="1200" height="405" alt=""><img class="cl k3" src="assets/img/cloud-6.png" width="1200" height="388" alt=""></div>
+ <div class="hm-copy" id="hero-copy">
+  <p class="hm-label" data-r style="--d:.9s"><i></i>Design resources and studio</p>
+  <h1 class="display" id="hm-h1" data-l><span class="ln"><span style="--d:.2s">Tools for designers who care about craft.</span></span></h1>
+  <p class="hm-body" data-r style="--d:1.05s">E-books, courses, templates, software and audiobooks. And a studio for bespoke work when you want it built.</p>
+  <div class="btnrow" data-r style="--d:1.2s"><a class="ink-btn" href="shop.html">Shop resources</a><a class="ink-btn r" href="design-services.html">Work with the studio</a></div>
+ </div>
+ <div class="hm-cue" data-r="fade" style="--d:1.4s" aria-hidden="true"><span>SCROLL</span><svg viewBox="0 0 12 84"><path class="st" d="M6 2C7 20 5 40 6.5 70" fill="none" stroke="#1D201E" stroke-width="2.4" stroke-linecap="round"/><rect class="dot" x="2" y="74" width="8" height="8" fill="#B32A2A"/></svg></div>
 </section>
 
-<div>
-<section class="intro wrap index_intro_out" id="intro">
-  <div class="head">
-    <h2 class="t-h1" data-lines>Two moments<br>win a sale</h2>
-    <p class="lead" data-r>Most marketing pushes one channel and hopes for the best. We split the work into the two moments that decide a sale: when someone discovers you, and when they decide to buy. Every package does one of those jobs, and every price is on the page.</p>
-  </div>
-  <div class="journey index_journy_out" id="journey" aria-hidden="true">
-    <div class="line"></div><div class="prog"></div>
-    <i class="stop" style="left:0;--my:70" data-at="0"></i><i class="stop" style="left:50%;--my:260" data-at=".5"></i><i class="stop" style="left:100%;--my:450" data-at="1"></i>
-    <div class="st" style="--my:0"><span class="lbl-s">They find you</span><span class="sat" id="stA">Discovery</span></div>
-    <div class="st r" style="--my:476"><span class="lbl-s">They pick you</span><span class="sat" id="stB">Decision</span></div>
-    <i class="tk" style="--i:0;--my:96" data-at=".05625"></i><div class="jp" style="--i:0;--my:96" data-at=".05625"><span class="chip" data-r>SEO</span></div>
-    <i class="tk" style="--i:1;--my:150" data-at=".23403"></i><div class="jp" style="--i:1;--my:150" data-at=".23403"><span class="chip" data-r>PPC</span></div>
-    <i class="tk" style="--i:2;--my:204" data-at=".41181"></i><div class="jp" style="--i:2;--my:204" data-at=".41181"><span class="chip" data-r>Social media</span></div>
-    <i class="tk" style="--i:3;--my:290" data-at=".58889"></i><div class="jp" style="--i:3;--my:290" data-at=".58889"><span class="chip dk" data-r>UX/UI</span></div>
-    <i class="tk" style="--i:4;--my:344" data-at=".76667"></i><div class="jp" style="--i:4;--my:344" data-at=".76667"><span class="chip dk" data-r>Email marketing</span></div>
-    <i class="tk" style="--i:5;--my:398" data-at=".94444"></i><div class="jp" style="--i:5;--my:398" data-at=".94444"><span class="chip dk" data-r>ORM</span></div>
-    <i class="dot"></i>
-  </div>
-  <div class="stages">
-    <div class="stage" data-r><span class="lbl-s">They find you</span><span class="sat">Discovery</span><div class="chips"><span class="chip">SEO</span><span class="chip">PPC</span><span class="chip">Social media</span></div></div>
-    <i class="stage-rule" data-r></i>
-    <div class="stage" data-r><span class="lbl-s">They pick you</span><span class="sat">Decision</span><div class="chips"><span class="chip dk">UX/UI</span><span class="chip dk">Email marketing</span><span class="chip dk">ORM</span></div></div>
-  </div>
+<div class="hm-cloud" id="cloud" aria-hidden="true"><i class="cg"></i><img class="cl c1" src="assets/img/cloud-1.png" width="1200" height="397" alt=""><img class="cl c2" src="assets/img/cloud-2.png" width="1200" height="405" alt=""><img class="cl c3" src="assets/img/cloud-3.png" width="1200" height="396" alt=""><img class="cl c4" src="assets/img/cloud-4.png" width="1200" height="430" alt=""><img class="cl c5" src="assets/img/cloud-5.png" width="1200" height="360" alt=""><img class="cl c6" src="assets/img/cloud-6.png" width="1200" height="388" alt=""></div>
+
+<section class="hm-intro wrap" aria-labelledby="hm-intro-h">
+ <div class="hm-ground-a" aria-hidden="true"><i data-par="0.08"></i></div>
+ <div class="gs" data-g><small>01</small><u></u><b lang="ko">자료</b><i></i></div>
+ <p class="hm-mseal" data-r aria-hidden="true"><small>01</small><u></u><b lang="ko">자료</b><i></i></p>
+ <h2 class="h1" id="hm-intro-h" data-l><span class="ln"><span><span class="hm-d">Resources made by the studio, bought once and kept.</span><span class="hm-m">Resources made by the studio, bought once and kept for good.</span></span></span></h2>
+ <p class="lead" data-r style="--d:.3s">E-books, courses, software, templates and audiobooks. Every purchase lands in your account library.</p>
 </section>
 
-<section class="services wrap index_service_out" id="services">
-  <div class="path" id="discovery">
-    <div class="path-head" data-r><span class="lbl">01</span><h3>Discovery</h3><p>Get in front of people searching, scrolling and comparing, before they have picked anyone.</p><a href="services.php#discovery" class="ul st index_ser_ul">Shop Discovery</a></div>
-    <div class="cards">
-      <div data-r><a href="seo.php" class="card"><div class="clip"><img src="assets/img/card-seo.jpg" width="720" height="1080" alt="A woman walking down a narrow white lane with a teal shop door lit up beside her" loading="lazy"></div><div class="ov"></div><div class="cp"><h4>SEO</h4><div class="ft"><p>Rank for the searches your customers already make, so they find you before anyone else.</p><hr><div class="pr"><b>From <span data-price="svc:seo:from"></span></b><span class="ul">View more</span></div></div></div></a></div>
-      <div data-r><a href="ppc.php" class="card"><div class="clip"><img src="assets/img/card-ppc.jpg" width="720" height="1080" alt="A man at a café table looking at his phone" loading="lazy"></div><div class="ov"></div><div class="cp"><h4>PPC</h4><div class="ft"><p>Paid search ads that show up the moment someone is ready to buy, right where they look.</p><hr><div class="pr"><b>From <span data-price="svc:ppc:from"></span></b><span class="ul">View more</span></div></div></div></a></div>
-      <div data-r><a href="social-media.php" class="card"><div class="clip"><img src="assets/img/card-social-media.jpg" width="720" height="1080" alt="A potter taking a photo of her shelves of ceramics on her phone" loading="lazy"></div><div class="ov"></div><div class="cp"><h4>Social media</h4><div class="ft"><p>Posts, replies and a steady feed that put you in front of people still scrolling.</p><hr><div class="pr"><b>From <span data-price="svc:social-media:from"></span></b><span class="ul">View more</span></div></div></div></a></div>
-    </div>
+<section class="hm-gallery wrap" id="shelf" aria-label="Resources">
+ <div class="hm-shelftop" data-r>
+  <div class="hm-tabs" role="group" aria-label="Filter by category">
+   <button type="button" class="tab" aria-pressed="true" data-cat="">All</button><button type="button" class="tab" aria-pressed="false" data-cat="E-books">E-books</button><button type="button" class="tab" aria-pressed="false" data-cat="Video courses">Video courses</button><button type="button" class="tab" aria-pressed="false" data-cat="Software">Software</button><button type="button" class="tab" aria-pressed="false" data-cat="Templates">Templates</button><button type="button" class="tab" aria-pressed="false" data-cat="Audiobooks">Audiobooks</button>
   </div>
-  <div class="svc-rule" data-r></div>
-  <div class="path" id="decision">
-    <div class="path-head" data-r><span class="lbl">02</span><h3>Decision</h3><p>Turn the people who find you into people who buy, then bring them back for the next order.</p><a href="services.php#decision" class="ul st index_ser_ul">Shop Decision</a></div>
-    <div class="cards">
-      <div data-r><a href="ux-ui.php" class="card"><div class="clip"><img src="assets/img/card-ux-ui.jpg" width="720" height="1080" alt="A wooden table with sheets of drawing paper and a teal cup in a sunlit room with linen curtains" loading="lazy"></div><div class="ov"></div><div class="cp"><h4>UX/UI</h4><div class="ft"><p>A website built around how your customers decide, so more of your visits turn into orders.</p><hr><div class="pr"><b>One price, from <span data-price="svc:ux-ui:from"></span></b><span class="ul">View more</span></div></div></div></a></div>
-      <div data-r><a href="email-marketing.php" class="card"><div class="clip"><img src="assets/img/card-email-marketing.jpg" width="720" height="1080" alt="A woman reading on her phone by a shuttered window" loading="lazy"></div><div class="ov"></div><div class="cp"><h4>Email marketing</h4><div class="ft"><p>Emails that bring people back, keep you in mind and turn one order into the next one.</p><hr><div class="pr"><b>From <span data-price="svc:email-marketing:from"></span></b><span class="ul">View more</span></div></div></div></a></div>
-      <div data-r><a href="orm.php" class="card"><div class="clip"><img src="assets/img/card-orm.jpg" width="720" height="1080" alt="A couple outside a teal shop door looking at a phone together" loading="lazy"></div><div class="ov"></div><div class="cp"><h4>ORM</h4><div class="ft"><p>Reviews and search results that work in your favour at the moment people compare you.</p><hr><div class="pr"><b>From <span data-price="svc:orm:from"></span></b><span class="ul">View more</span></div></div></div></a></div>
-    </div>
-  </div>
+  <a class="seal-link hm-viewall" href="shop.html"><b lang="ko" aria-hidden="true">모<br>두</b>View all resources</a>
+ </div>
+ <div class="hm-shelf" id="hm-shelf" data-ids="112 025 117 114"></div>
+ <div class="hm-dots" id="hm-shelf-dots" aria-hidden="true"></div>
+ <a class="seal-link hm-viewall-m" href="shop.html"><b lang="ko" aria-hidden="true">모<br>두</b>View all resources</a>
 </section>
 
-<section class="about wrap index_about_out" id="about">
-  <p class="lbl" data-r>About us</p>
-  <p class="stmt" id="stmt" data-r><span>Diggidesert is a digital marketing studio for businesses that would rather see a price than sit through a pitch.</span> <span>We handle search, social, email, reviews and websites, and keep every one of them simple to buy.</span></p>
-  <a href="about.php" class="btn index_btn_about" data-r>About Diggidesert</a>
+<div class="hm-cloud hm-cloud2" aria-hidden="true"><img class="cl d1" src="assets/img/cloud-2.png" width="1200" height="405" alt=""><img class="cl d2" src="assets/img/cloud-3.png" width="1200" height="396" alt=""><img class="cl d3" src="assets/img/cloud-4.png" width="1200" height="430" alt=""><img class="cl d4" src="assets/img/cloud-6.png" width="1200" height="388" alt=""></div>
+
+<section class="hm-steps" aria-labelledby="hm-steps-h">
+ <div class="hm-water" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="gs" data-g><small>02</small><u></u><b lang="ko">과정</b><i></i></div>
+  <p class="hm-mseal" data-r aria-hidden="true"><small>02</small><u></u><b lang="ko">과정</b><i></i></p>
+  <h2 class="h2" id="hm-steps-h" data-l><span class="ln"><span>Three steps from browsing to your library.</span></span></h2>
+  <ol class="hm-stones" data-reveal>
+   <li class="hm-stone"><div class="hm-rock"><i class="ring"></i><i class="ring r2"></i><img src="assets/img/stone-1.png" width="600" height="333" alt="" loading="lazy"><b lang="ko" aria-hidden="true">일</b></div><h3 class="h4">Choose what you need</h3><p>Browse five categories and add what you need to your cart. The price you see is the whole price.</p></li>
+   <li class="hm-stone"><div class="hm-rock"><i class="ring"></i><i class="ring r2"></i><img src="assets/img/stone-2.png" width="600" height="356" alt="" loading="lazy"><b lang="ko" aria-hidden="true">이</b></div><h3 class="h4">Sign in and pay</h3><p>Create an account at checkout. Payment runs through a secure provider, so your card details never reach us.</p></li>
+   <li class="hm-stone"><div class="hm-rock"><i class="ring"></i><i class="ring r2"></i><img src="assets/img/stone-3.png" width="600" height="332" alt="" loading="lazy"><b lang="ko" aria-hidden="true">삼</b><i class="hm-perch" data-at="stone"></i></div><h3 class="h4">Keep it in your library</h3><p>Your files and invoices wait in your account library, ready to download again whenever you need them.</p></li>
+  </ol>
+ </div>
 </section>
 
-<section class="how wrap index_how_out" id="how">
-  <div class="head">
-    <h2 class="t-h1" data-lines>How buying works</h2>
-    <p class="lead" data-r>Choose what you need, pay for the term once and follow the work from your account.</p>
+<section class="hm-studio" aria-labelledby="hm-studio-h">
+ <i class="tear down" style="--tear:var(--paper)" aria-hidden="true"></i>
+ <div class="hm-tex" aria-hidden="true"></div>
+ <div class="hm-bloom" aria-hidden="true"></div>
+ <div class="hm-big" lang="ko" aria-hidden="true"><span>작</span><span>업</span><span>실</span></div>
+ <div class="wrap">
+  <div class="gs" data-g><small>03</small><u></u><b lang="ko">작업실</b><i></i></div>
+  <p class="hm-mseal" data-r aria-hidden="true"><small>03</small><u></u><b lang="ko">작업실</b><i></i></p>
+  <div class="hm-studio-head">
+   <h2 class="h2" id="hm-studio-h" data-l><span class="ln"><span>Bespoke design, when you want it built.</span></span></h2>
+   <div class="hm-side" data-r style="--d:.2s"><p>Five services, run by the same people who write the courses and make the templates.</p><a class="ink-btn r" href="design-services.html">Work with the studio</a></div>
   </div>
-  <div class="steps">
-    <div class="step" data-r><hr><span class="n">01</span><h3>Pick a service</h3><p>Start from Discovery or Decision, or mix services from both in one order.</p></div>
-    <div class="step" data-r><hr><span class="n">02</span><h3>Pick a tier and term</h3><p>Every tier lists what is in it. UX/UI websites are one price, no term.</p></div>
-    <div class="step" data-r><hr><span class="n">03</span><h3>Pay once</h3><p>The whole term is paid once at checkout, with nothing billed after it ends.</p></div>
-    <div class="step" data-r><hr><span class="n">04</span><h3>Track the work</h3><p>Updates and files land in your account as the work moves along.</p></div>
+  <div class="hm-screen" id="hm-screen" data-reveal>
+   <a class="hm-pnl" href="design-services.html?service=ui" data-n="1"><span class="hm-pnl-copy"><b>User interface</b><span>Screens, systems and components, built to ship.</span></span><span class="hm-pnl-ft"><span class="n">01</span><span class="k" lang="ko"><span>화</span><span>면</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=ux" data-n="2"><span class="hm-pnl-copy"><b>User experience</b><span>Flows, research and prototypes before anything is drawn.</span></span><span class="hm-pnl-ft"><span class="n">02</span><span class="k" lang="ko"><span>경</span><span>험</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=illustration" data-n="3"><span class="hm-pnl-copy"><b>Illustration</b><span>Drawn work with a point of view, made for your product.</span></span><span class="hm-pnl-ft"><span class="n">03</span><span class="k" lang="ko"><span>그</span><span>림</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=e-commerce" data-n="4"><span class="hm-pnl-copy"><b>E-commerce</b><span>Stores, product pages and checkouts, designed end to end.</span></span><span class="hm-pnl-ft"><span class="n">04</span><span class="k" lang="ko"><span>상</span><span>점</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=ab-testing" data-n="5"><span class="hm-pnl-copy"><b>AB testing</b><span>Variants designed, measured and read with you.</span></span><span class="hm-pnl-ft"><span class="n">05</span><span class="k" lang="ko"><span>실</span><span>험</span></span></span></a>
   </div>
+  <div class="hm-dots" id="hm-screen-dots" aria-hidden="true"></div>
+  <a class="ink-btn r full hm-studio-m" href="design-services.html">Work with the studio</a>
+ </div>
 </section>
 
-<section class="compare wrap index_compare_out" id="compare">
-  <div class="head">
-    <h2 class="t-h1" data-lines>Compare the paths</h2>
-    <div class="hr" data-r><p class="lead">Start with the moment you need help with most, <br>or build your own mix of services in one order.</p><div class="jump"><p>Need something outside our packages?</p><a href="contact.php#brief" class="ul st jl index_compare_a">Contact us</a></div></div>
+<section class="hm-cat" id="hs" aria-labelledby="hm-cat-h">
+ <i class="tear" style="--tear:var(--paper)" aria-hidden="true"></i>
+ <div class="hm-stk">
+  <div class="hm-cat-hd wrap">
+   <div class="gs" data-g><small>04</small><u></u><b lang="ko">갈래</b><i></i></div>
+   <p class="hm-mseal" data-r aria-hidden="true"><small>04</small><u></u><b lang="ko">갈래</b><i></i></p>
+   <h2 class="h2" id="hm-cat-h" data-l><span class="ln"><span>Five ways into the craft.</span></span></h2>
+   <p class="hm-count" aria-hidden="true"><span id="hsn">1</span> / 5</p>
+   <p class="hm-cat-lead" data-r>Every category is made in the studio, bought once and kept in your library.</p>
   </div>
-  <div class="tabs" role="tablist" aria-label="Ways to buy" data-r>
-    <span class="tabind" aria-hidden="true"></span>
-    <button class="tab" type="button" role="tab" id="t-discovery" aria-controls="p-discovery" aria-selected="true"><b>Discovery</b><small>They find you</small></button>
-    <button class="tab" type="button" role="tab" id="t-decision" aria-controls="p-decision" aria-selected="false" tabindex="-1"><b>Decision</b><small>They pick you</small></button>
-    <button class="tab" type="button" role="tab" id="t-build" aria-controls="p-build" aria-selected="false" tabindex="-1"><b>Build your own</b><small>Pick and mix</small></button>
+  <div class="hm-sbox" id="sbox" data-r>
+   <span class="hm-rod hm-rl" aria-hidden="true"></span>
+   <div class="hm-sheet" id="sheet">
+    <div class="hm-strip" id="strip">
+     <div class="hm-stn first"><p>Unroll it slowly. Every category is made in the studio, bought once and kept in your library.</p><small class="caps">Keep scrolling</small></div>
+     <div class="hm-stn"><span class="kr" lang="ko" aria-hidden="true"><span>전</span><span>자</span><span>책</span><i></i></span><img src="assets/img/ink-e-books.jpg" width="820" height="820" alt="Ink painting of an open bound book" loading="lazy"><div class="tx"><h3>E-books</h3><p>Long reads on layout, type and design systems.</p><a class="tlink" href="shop.html?cat=e-books">Browse e-books<i></i></a></div></div>
+     <div class="hm-stn"><span class="kr" lang="ko" aria-hidden="true"><span>강</span><span>의</span><i></i></span><img src="assets/img/ink-video-courses.jpg" width="820" height="820" alt="Ink painting of brushes hanging from a rack" loading="lazy"><div class="tx"><h3>Video courses</h3><p>Lessons you work through at your own pace, with the files to follow along.</p><a class="tlink" href="shop.html?cat=video-courses">Browse video courses<i></i></a></div></div>
+     <div class="hm-stn"><span class="kr" lang="ko" aria-hidden="true"><span>소</span><span>프</span><span>트</span><span>웨</span><span>어</span><i></i></span><img src="assets/img/ink-software.jpg" width="820" height="820" alt="Ink painting of a carved printing block" loading="lazy"><div class="tx"><h3>Software</h3><p>Small tools that take the repetitive work out of design.</p><a class="tlink" href="shop.html?cat=software">Browse software<i></i></a></div></div>
+     <div class="hm-stn"><span class="kr" lang="ko" aria-hidden="true"><span>템</span><span>플</span><span>릿</span><i></i></span><img src="assets/img/ink-templates.jpg" width="820" height="820" alt="Ink painting of stacked patterned tiles" loading="lazy"><div class="tx"><h3>Templates</h3><p>Starting points you make your own.</p><a class="tlink" href="shop.html?cat=templates">Browse templates<i></i></a></div></div>
+     <div class="hm-stn"><span class="kr" lang="ko" aria-hidden="true"><span>오</span><span>디</span><span>오</span><span>북</span><i></i></span><img src="assets/img/ink-audiobooks.jpg" width="820" height="820" alt="Ink painting of a gayageum zither" loading="lazy"><div class="tx"><h3>Audiobooks</h3><p>The craft, read to you while you work.</p><a class="tlink" href="shop.html?cat=audiobooks">Browse audiobooks<i></i></a></div></div>
+    </div>
+   </div>
+   <span class="hm-rod hm-rr" id="rr" aria-hidden="true"></span>
   </div>
-  <div class="panels" id="panels" data-r>
-    <div class="panel cur" role="tabpanel" id="p-discovery" aria-labelledby="t-discovery">
-      <div class="pp">
-        <div class="clip"><img src="assets/img/compare-discovery.jpg" width="1120" height="1120" alt="A woman on a white lane looking up at a teal shop window while holding her phone" loading="lazy"></div>
-        <div class="cp">
-          <h3>Discovery</h3>
-          <p>Getting in front of people searching, scrolling and comparing. Pick one service or all three, each on its own term.</p>
-          <div class="chips"><span class="chip ol">SEO</span><span class="chip ol">PPC</span><span class="chip ol">Social media</span></div>
-          <div class="facts"><div><span class="lbl-s">Price</span><b>From <span data-price="path:discovery"></span></b></div><div><span class="lbl-s">Terms</span><b>1, 3, 6 or 12 months</b></div></div>
-          <a href="services.php#discovery" class="btn index_btn_about">Shop Discovery</a>
-        </div>
-      </div>
-    </div>
-    <div class="panel" role="tabpanel" id="p-decision" aria-labelledby="t-decision" hidden>
-      <div class="pp">
-        <div class="clip"><img src="assets/img/compare-decision.jpg" width="1120" height="1120" alt="A woman in a boutique weighing up a ceramic jug in her hands" loading="lazy"></div>
-        <div class="cp">
-          <h3>Decision</h3>
-          <p>Turning the people who find you into people who buy. Pick one service or all three. UX/UI websites are one price, no term.</p>
-          <div class="chips"><span class="chip ol">UX/UI</span><span class="chip ol">Email marketing</span><span class="chip ol">ORM</span></div>
-          <div class="facts"><div><span class="lbl-s">Price</span><b>From <span data-price="path:decision"></span></b></div><div><span class="lbl-s">Terms</span><b>1, 3, 6 or 12 months</b></div></div>
-          <a href="services.php#decision" class="btn index_btn_about">Shop Decision</a>
-        </div>
-      </div>
-    </div>
-    <div class="panel" role="tabpanel" id="p-build" aria-labelledby="t-build" hidden>
-      <div class="pp">
-        <div class="clip"><img src="assets/img/compare-build-your-own.jpg" width="1120" height="1120" alt="A woman in a boutique gathering a cup, a bowl and a jug onto a linen tray" loading="lazy"></div>
-        <div class="cp">
-          <h3>Build your own</h3>
-          <p>Mix services from both paths in one order. Every tier shows what it includes before you choose, and each service keeps its own term.</p>
-          <div class="facts"><div><span class="lbl-s">Tiers</span><b>Bronze, Silver, Gold</b></div><div><span class="lbl-s">Terms</span><b>1, 3, 6 or 12 months</b></div></div>
-          <a href="build-your-own.php" class="btn index_btn_about">Start building</a>
-        </div>
-      </div>
-    </div>
-  </div>
+  <ul class="hm-list wrap" data-r>
+   <li><a href="shop.html?cat=e-books"><img src="assets/img/ink-e-books.jpg" width="64" height="64" alt="" loading="lazy"><span><b>E-books</b><span>Long reads on layout, type and design systems.</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6H10M6 10L10 6L6 2" stroke-width="1.4" stroke="#B32A2A" fill="none"/></svg></a></li>
+   <li><a href="shop.html?cat=video-courses"><img src="assets/img/ink-video-courses.jpg" width="64" height="64" alt="" loading="lazy"><span><b>Video courses</b><span>Lessons you work through at your own pace.</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6H10M6 10L10 6L6 2" stroke-width="1.4" stroke="#B32A2A" fill="none"/></svg></a></li>
+   <li><a href="shop.html?cat=software"><img src="assets/img/ink-software.jpg" width="64" height="64" alt="" loading="lazy"><span><b>Software</b><span>Small tools that take the repetitive work out of design.</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6H10M6 10L10 6L6 2" stroke-width="1.4" stroke="#B32A2A" fill="none"/></svg></a></li>
+   <li><a href="shop.html?cat=templates"><img src="assets/img/ink-templates.jpg" width="64" height="64" alt="" loading="lazy"><span><b>Templates</b><span>Starting points you make your own.</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6H10M6 10L10 6L6 2" stroke-width="1.4" stroke="#B32A2A" fill="none"/></svg></a></li>
+   <li><a href="shop.html?cat=audiobooks"><img src="assets/img/ink-audiobooks.jpg" width="64" height="64" alt="" loading="lazy"><span><b>Audiobooks</b><span>The craft, read to you while you work.</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6H10M6 10L10 6L6 2" stroke-width="1.4" stroke="#B32A2A" fill="none"/></svg></a></li>
+  </ul>
+ </div>
 </section>
 
-<section class="terms index_terms_out" id="terms">
-  <div class="clip"><img src="assets/img/fixed-terms-open-shop.jpg" width="1600" height="1189" alt="A shopkeeper opening the teal shutters of her shop in the morning" loading="lazy"></div>
-  <div class="cp">
-    <div class="tag" data-r><i></i><span class="lbl-s">Our terms</span></div>
-    <h2 class="t-h1" data-lines>No subscriptions,<br>no auto renewal</h2>
-    <div class="stmts index_stmts_out">
-      <div data-r><span class="n">01</span><div><h3>One price for the whole term</h3><p>The price on the page covers the full term, paid once at checkout.</p></div></div>
-      <div data-r><span class="n">02</span><div><h3>Nothing rolls on</h3><p>When your term ends, so does the bill. You decide if you want more.</p></div></div>
-      <div data-r><span class="n">03</span><div><h3>Mix what you need</h3><p>Put any services in one order, each on the term that suits it.</p></div></div>
-    </div>
+<div class="hm-cloud hm-cloud3" aria-hidden="true"><img class="cl e1" src="assets/img/cloud-5.png" width="1200" height="360" alt="" loading="lazy"><img class="cl e2" src="assets/img/cloud-1.png" width="1200" height="397" alt="" loading="lazy"><img class="cl e3" src="assets/img/cloud-6.png" width="1200" height="388" alt="" loading="lazy"><img class="cl e4" src="assets/img/cloud-2.png" width="1200" height="405" alt="" loading="lazy"></div>
+
+<section class="hm-faq wrap" aria-labelledby="hm-faq-h">
+ <div class="gs" data-g><small>05</small><u></u><b lang="ko">질문</b><i></i></div>
+ <p class="hm-mseal" data-r aria-hidden="true"><small>05</small><u></u><b lang="ko">질문</b><i></i></p>
+ <h2 class="h2" id="hm-faq-h" data-l><span class="ln"><span>Frequently asked questions.</span></span></h2>
+ <div class="hm-doors" id="doors" data-r>
+  <div class="hm-trk t" aria-hidden="true"><i class="hm-perch" data-at="door"></i></div>
+  <div class="hm-drs">
+   <div class="hm-dr on" data-f="plum">
+    <h3><button type="button" class="hm-dr-face" id="dt0" aria-controls="dp0" aria-expanded="true"><span class="lat" aria-hidden="true"></span><span class="pap"><small>01</small><span class="kr" lang="ko" aria-hidden="true"><span>매</span><span>화</span></span><i class="pull" aria-hidden="true"></i><span class="q">Can I use a resource on client work?</span><span class="mk" aria-hidden="true"></span></span></button></h3>
+    <div class="hm-dr-open" id="dp0" role="region" aria-labelledby="dt0"><figure><img src="assets/img/door-plum.jpg" width="600" height="600" alt="Ink painting of a plum branch in blossom" loading="lazy"><figcaption lang="ko" aria-hidden="true"><span>매</span><span>화</span><i></i></figcaption></figure><div class="tx"><small>01 · Plum</small><p class="q2" aria-hidden="true">Can I use a resource on client work?</p><i class="rule"></i><p>Yes. Each resource is licensed to the person who buys it, for their own work and client work. Reselling or sharing the files themselves is not allowed.</p><a class="tlink" href="contact.html">Ask the studio something else<i></i></a></div></div>
+   </div>
+   <div class="hm-dr" data-f="orchid">
+    <h3><button type="button" class="hm-dr-face" id="dt1" aria-controls="dp1" aria-expanded="false"><span class="lat" aria-hidden="true"></span><span class="pap"><small>02</small><span class="kr" lang="ko" aria-hidden="true"><span>난</span><span>초</span></span><i class="pull" aria-hidden="true"></i><span class="q">Do I need an account?</span><span class="mk" aria-hidden="true"></span></span></button></h3>
+    <div class="hm-dr-open" id="dp1" role="region" aria-labelledby="dt1"><figure><img src="assets/img/door-orchid.jpg" width="600" height="600" alt="Ink painting of an orchid" loading="lazy"><figcaption lang="ko" aria-hidden="true"><span>난</span><span>초</span><i></i></figcaption></figure><div class="tx"><small>02 · Orchid</small><p class="q2" aria-hidden="true">Do I need an account?</p><i class="rule"></i><p>Yes. You create one at checkout, so every purchase lands in a library you can come back to.</p><a class="tlink" href="contact.html">Ask the studio something else<i></i></a></div></div>
+   </div>
+   <div class="hm-dr" data-f="chrysanthemum">
+    <h3><button type="button" class="hm-dr-face" id="dt2" aria-controls="dp2" aria-expanded="false"><span class="lat" aria-hidden="true"></span><span class="pap"><small>03</small><span class="kr" lang="ko" aria-hidden="true"><span>국</span><span>화</span></span><i class="pull" aria-hidden="true"></i><span class="q">Which currencies do you take?</span><span class="mk" aria-hidden="true"></span></span></button></h3>
+    <div class="hm-dr-open" id="dp2" role="region" aria-labelledby="dt2"><figure><img src="assets/img/door-chrysanthemum.jpg" width="600" height="600" alt="Ink painting of a chrysanthemum" loading="lazy"><figcaption lang="ko" aria-hidden="true"><span>국</span><span>화</span><i></i></figcaption></figure><div class="tx"><small>03 · Chrysanthemum</small><p class="q2" aria-hidden="true">Which currencies do you take?</p><i class="rule"></i><p>US dollars, Australian dollars, Canadian dollars, euros and pounds. Pick yours in the menu.</p><a class="tlink" href="contact.html">Ask the studio something else<i></i></a></div></div>
+   </div>
+   <div class="hm-dr" data-f="bamboo">
+    <h3><button type="button" class="hm-dr-face" id="dt3" aria-controls="dp3" aria-expanded="false"><span class="lat" aria-hidden="true"></span><span class="pap"><small>04</small><span class="kr" lang="ko" aria-hidden="true"><span>대</span><span>나</span><span>무</span></span><i class="pull" aria-hidden="true"></i><span class="q">How do I brief the studio?</span><span class="mk" aria-hidden="true"></span></span></button></h3>
+    <div class="hm-dr-open" id="dp3" role="region" aria-labelledby="dt3"><figure><img src="assets/img/door-bamboo.jpg" width="600" height="600" alt="Ink painting of bamboo" loading="lazy"><figcaption lang="ko" aria-hidden="true"><span>대</span><span>나</span><span>무</span><i></i></figcaption></figure><div class="tx"><small>04 · Bamboo</small><p class="q2" aria-hidden="true">How do I brief the studio?</p><i class="rule"></i><p>Use the enquiry form on the services page. We come back with a scope, a fixed quote and a start date.</p><a class="tlink" href="contact.html">Ask the studio something else<i></i></a></div></div>
+   </div>
   </div>
+  <div class="hm-trk b" aria-hidden="true"></div>
+ </div>
+ <a class="seal-link hm-ask-m" href="contact.html"><b lang="ko" aria-hidden="true">질<br>문</b>Ask the studio something else</a>
 </section>
 
-<section class="band dark index_band_out" id="packages">
-  <div class="clip"><img src="assets/img/package-band-boutique.jpg" width="2000" height="1129" alt="" loading="lazy"></div>
-  <div class="ov"></div>
-  <div class="cp">
-    <div class="tag" data-r><i></i><span class="lbl-s">Packages</span></div>
-    <h2 class="t-h1" data-lines>Choose your package</h2>
-    <p class="lead" data-r>Every service comes in tiers with the price on the page. Pick one, pick a term and check out. UX/UI websites are one price, no term.</p>
-    <div class="list">
-      <a href="seo.php" data-r><span class="sat">SEO</span><small>From <span data-price="svc:seo:from"></span></small></a>
-      <a href="ppc.php" data-r><span class="sat">PPC</span><small>From <span data-price="svc:ppc:from"></span></small></a>
-      <a href="social-media.php" data-r><span class="sat">Social media</span><small>From <span data-price="svc:social-media:from"></span></small></a>
-      <a href="ux-ui.php" data-r><span class="sat">UX/UI</span><small>One price, from <span data-price="svc:ux-ui:from"></span></small></a>
-      <a href="email-marketing.php" data-r><span class="sat">Email marketing</span><small>From <span data-price="svc:email-marketing:from"></span></small></a>
-      <a href="orm.php" data-r><span class="sat">ORM</span><small>From <span data-price="svc:orm:from"></span></small></a>
-    </div>
-    <div class="brow" data-r><a href="services.php" class="btn light index_dark_light_btn">Explore all services</a><div class="jump"><p>Need something outside our packages?</p><a href="contact.php#brief" class="ul st jl index_dark_con_a">Contact us</a></div></div>
-  </div>
+<section class="hm-close" id="close" aria-labelledby="hm-close-h">
+ <div class="hm-ground-b" aria-hidden="true"><div class="art" id="hm-art-b"><i class="hm-perch" data-at="roof"></i></div><i class="wash"></i></div>
+ <div class="hm-close-in">
+  <h2 class="hm-close-h" id="hm-close-h" data-l><span class="ln"><span>Shop the resources. Call the studio when the brief gets bigger.</span></span></h2>
+  <div class="btnrow" data-r style="--d:.3s"><a class="ink-btn" href="shop.html">Shop resources</a><a class="ink-btn r" href="design-services.html">Work with the studio</a></div>
+ </div>
 </section>
-</div>
 
 <?php include 'includes/footer.php'; ?>

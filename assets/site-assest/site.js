@@ -1,4 +1,5 @@
 (function () {
+  console.log("JavaScript site file is working!");
   'use strict';
 
   var VERSION = '1.0';

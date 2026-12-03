@@ -29,7 +29,41 @@
       </div>
       <a class="logo" href="index.html" aria-label="Seoulpixel home"><span class="logo-seal" lang="ko" aria-hidden="true"><span>서</span><span>울</span><span>픽</span><span>셀</span></span><span class="logo-wm" aria-hidden="true">SEOULPIXEL</span></a>
       <div class="nav-actions">
-        <div class="cur"><button type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Currency"><i></i><span data-cur-label>USD</span><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5"/></svg></button><ul class="cur-list" role="listbox" aria-label="Currency"></ul></div>
+        <div class="cur cur-div">
+          <button type="button" class="cur-btn" aria-haspopup="listbox" aria-expanded="true" aria-label="Currency">
+            <i></i>
+            <span data-cur-label="">USD</span>
+            <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <path d="M1.5 3.5 5 7l3.5-3.5"></path>
+            </svg>
+          </button>
+          <ul class="cur-list" role="listbox" aria-label="Currency" data-currency="">
+            <li role="option" tabindex="-1" data-v="USD" aria-selected="true">
+              <b>USD</b>
+              <span>US dollar</span>
+            </li>
+            <li role="option" tabindex="-1" data-v="AUD" aria-selected="false">
+              <b>AUD</b>
+              <span>Australian dollar</span>
+            </li>
+            <li role="option" tabindex="-1" data-v="CAD" aria-selected="false">
+              <b>CAD</b>
+              <span>Canadian dollar</span>
+            </li>
+            <li role="option" tabindex="-1" data-v="EUR" aria-selected="false">
+              <b>EUR</b>
+              <span>Euro</span>
+            </li>
+            <li role="option" tabindex="-1" data-v="GBP" aria-selected="false">
+              <b>GBP</b>
+              <span>Pound sterling</span>
+            </li>
+            <li role="option" tabindex="-1" data-v="GBP" aria-selected="false">
+              <b>vij</b>
+              <span>Pound sterling</span>
+            </li>
+          </ul>
+        </div>
         <a href="log-in.html" data-auth="out">Sign in</a>
         <a href="account-library.html" data-auth="in">Account</a>
         <a class="nav-cart" href="cart.html"><span class="d">Cart (<span data-cart-count>0</span>)</span><span class="m" aria-hidden="true">(<span data-cart-count>0</span>)</span></a>

@@ -44,8 +44,8 @@
                     <div class="foot-pay">
                         <h2 class="foot-h">We take</h2>
                         <span>
-                        <img src="assets/img/visa.svg" width="32" height="32" alt="Visa">
-                        <img src="assets/img/mastercard.svg" width="32" height="32" alt="Mastercard">
+                        <img src="./assets/img/visa.svg" width="32" height="32" alt="Visa">
+                        <img src="./assets/img/mastercard.svg" width="32" height="32" alt="Mastercard">
                         </span>
                     </div>
                     </div>
@@ -72,9 +72,9 @@
         <script src="uiframe/js/flickity.pkgd.min.js"></script>   
         <script src="uiframe/js/aos.js"></script>
         <script src="./uiframe/js/home-js.js"></script>
-        <script src="assets/site-assest/catalogue.js"></script>
-        <script src="assets/site-assest/site.js"></script>
-        <!-- <script src="assets/site-assest/home.js"></script> -->
+        <script src="/assets/site-assest/catalogue.js"></script>
+        <!-- <script src="/assets/site-assest/site.js"></script> -->
+        <!-- <script src="./assets/site-assest/home.js"></script> -->
         <script>
             $(document).ready(function () {
             $("#menuBtn").click(function () {
@@ -105,6 +105,39 @@
             });
             AOS.init();
         </script>
-        
+        <script>
+          
+        </script>
+        <script>
+            const munuBtn = document.querySelector(".nav-burger");
+            const clsBtn = document.querySelector(".menu-close");
+            const bodycls = document.querySelector("body");
+            const headerTop = document.getElementById("menu");
+
+            munuBtn.addEventListener("click", function () {
+                this.classList.add("is-active");
+                bodycls.classList.add("menu-open");
+                headerTop.classList.add("on");
+            });
+
+            clsBtn.addEventListener("click", function () {
+                munuBtn.classList.remove("is-active");
+                bodycls.classList.remove("menu-open");
+                headerTop.classList.remove("on");
+            });
+
+            // for currency 
+            const curBtn = document.querySelector(".cur-btn");
+            const curList = document.querySelector(".cur-div");
+
+            curBtn.addEventListener("click", function () {
+                curList.classList.toggle("on");
+            });
+            document.addEventListener("click", function (event) {
+                if (!curList.contains(event.target) && !curBtn.contains(event.target)) {
+                    curList.classList.remove("on");
+                }
+            });
+        </script>
    </body>
     </html>

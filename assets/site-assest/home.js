@@ -1,4 +1,5 @@
 (function () {
+  console.log("JavaScript home  file is working!");
   'use strict';
 
   var D = document, H = D.documentElement, sp = window.sp;
