@@ -1,6 +1,5 @@
 <?php include 'includes/header.php'; ?>
 
-<main class="auth" data-kind="forgot-password" id="main" tabindex="-1">
   <section class="auth-hero">
     <div class="auth-copy">
       <h1 class="h1 v" data-l="">
@@ -41,6 +40,5 @@
   <span class="auth-obj r v" data-r="rise" style="--d:.45s" aria-hidden="true">
     <img src="assets/img/pages/forgot-password/lantern.png" width="308" height="1400" alt="">
   </span>
-</main>
 
 <?php include 'includes/footer.php'; ?>

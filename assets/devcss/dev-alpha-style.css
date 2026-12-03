@@ -1,7 +1,9 @@
 .nav-link{
     color:#1D201E
 }
-
+.fq-list [data-r] ,.about-page [data-r] {
+    opacity: 1;
+}
 
 
 
