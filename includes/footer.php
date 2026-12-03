@@ -124,14 +124,14 @@
 
             munuBtn.addEventListener("click", function () {
                 this.classList.add("is-active");
-                bodycls.classList.add("menu-open");
-                headerTop.classList.add("on");
+                bodycls.classList.add("menu-open","menu-open");
+                headerTop.classList.add("on","on");
             });
 
             clsBtn.addEventListener("click", function () {
                 munuBtn.classList.remove("is-active");
-                bodycls.classList.remove("menu-open");
-                headerTop.classList.remove("on");
+                bodycls.classList.remove("menu-open","menu-open");
+                headerTop.classList.remove("on","on");
             });
 
             // for currency 
@@ -139,11 +139,11 @@
             const curList = document.querySelector(".cur-div");
 
             curBtn.addEventListener("click", function () {
-                curList.classList.toggle("on");
+                curList.classList.toggle("on","on");
             });
             document.addEventListener("click", function (event) {
                 if (!curList.contains(event.target) && !curBtn.contains(event.target)) {
-                    curList.classList.remove("on");
+                    curList.classList.remove("on","on");
                 }
             });
         </script>
