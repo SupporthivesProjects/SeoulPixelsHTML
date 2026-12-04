@@ -11,6 +11,7 @@
   height: 100vh;
   min-height: 640px;
   overflow: hidden;
+  z-index: unset;
 }
 .hm-art {
   position: absolute;
@@ -1726,6 +1727,55 @@ body[data-page="home"] .foot {
   .hm-cloud3 {
     display: none;
   }
+
+
+
+
+
+/* Background artwork */
+.hm-art {
+    position: relative;
+    z-index: 0;
+}
+
+/* Clouds behind content */
+.hm-hcloud,
+.hm-cloud {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Hero content above clouds */
+.hm-copy {
+    position: relative;
+    z-index: 3;
+}
+
+/* Buttons always above clouds */
+.hm-copy .btnrow {
+    position: relative;
+    z-index: 5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   .hm-intro {
     padding: 88px 24px 24px;

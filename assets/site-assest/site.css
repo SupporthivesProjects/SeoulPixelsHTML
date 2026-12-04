@@ -2814,3 +2814,21 @@ main:focus {
 html {
   overflow-x: clip;
 }
+
+
+@media screen and (min-width: 900px) {
+    html,
+    body,
+    main,
+    .main-container,
+    #smooth-wrapper,
+    #content {
+        overflow: visible !important;
+        overflow-x: clip !important;
+    }
+    /* Main sections */
+  .hm-cat {
+      min-height: 0;
+      overflow: visible;
+  }
+}

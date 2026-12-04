@@ -72,10 +72,91 @@
         <script src="uiframe/js/flickity.pkgd.min.js"></script>   
         <script src="uiframe/js/aos.js"></script>
         <script src="./uiframe/js/home-js.js"></script>
-        <script src="./assets/site-assest/catalogue.js"></script>
-        <script src="./assets/site-assest/site.js"></script>
-        <script src="./assets/site-assest/home.js"></script>
-        <script>
+        <script src="assets/site-assest/catalogue.js"></script>
+<script src="assets/site-assest/site.js"></script>
+<script>
+(function () {
+  var sp = window.sp, D = document, B = D.body;
+  if (!sp) return;
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+  var hero = D.querySelector('.ab-perch'), shelfP = D.querySelector('.ab-shelf-perch'), what = D.querySelector('.ab-what');
+  var frames = [].slice.call(D.querySelectorAll('.ab-frame img'));
+
+  function drift() {
+    if (RM) return;
+    var vh = innerHeight;
+    frames.forEach(function (im) {
+      var f = im.parentNode, r = f.getBoundingClientRect();
+      if (r.bottom < -40 || r.top > vh + 40) return;
+      var p = clamp((r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2), -1, 1);
+      im.style.translate = '0 ' + (p * r.height * 0.07).toFixed(1) + 'px';
+    });
+  }
+
+  var PIE = { up: ['flap-up', 1.531, 0.58, 0.62, 0.79], down: ['flap-down', 1.5625, 0.58, 0.60, 0.79], land: ['landing', 1.376, 0.70, 0.94, 0.88] };
+  var FEET = [0.34, 0.56];
+  var bird = null, imgs = {}, shown = '', raf = 0, on = false, at = hero, mode = 'sit';
+  function foot(p) { var r = p.getBoundingClientRect(); return [r.left + scrollX + r.width * FEET[0], r.top + scrollY + r.height * FEET[1], r.height]; }
+  function build() {
+    if (bird) return;
+    bird = D.createElement('div'); bird.className = 'pie'; bird.setAttribute('aria-hidden', 'true');
+    Object.keys(PIE).forEach(function (k) { var im = D.createElement('img'); im.src = 'assets/img/magpie-' + PIE[k][0] + '.png'; im.alt = ''; bird.appendChild(im); imgs[k] = im; });
+    B.appendChild(bird);
+  }
+  function draw(k, x, y, h, flip) {
+    if (shown !== k) { if (shown) imgs[shown].classList.remove('s'); imgs[k].classList.add('s'); shown = k; }
+    var s = PIE[k], hh = h / 1.11 * s[4], w = hh * s[1], im = imgs[k];
+    im.style.width = w.toFixed(1) + 'px';
+    im.style.transformOrigin = (s[2] * w).toFixed(1) + 'px ' + (s[3] * hh).toFixed(1) + 'px';
+    im.style.transform = 'translate3d(' + (x - s[2] * w).toFixed(1) + 'px,' + (y - s[3] * hh).toFixed(1) + 'px,0)' + (flip ? ' scaleX(-1)' : '');
+  }
+  function sitNow(p) {
+    cancelAnimationFrame(raf);
+    hero.classList.toggle('landed', p === hero); shelfP.classList.toggle('landed', p === shelfP);
+    at = p; mode = 'sit';
+    if (bird) { bird.remove(); bird = null; imgs = {}; shown = ''; }
+  }
+  function fly(to) {
+    var fromEl = at, a = foot(fromEl);
+    fromEl.classList.remove('landed');
+    build(); mode = 'fly'; at = to;
+    var g0 = foot(to), d0 = Math.hypot(g0[0] - a[0], g0[1] - a[1]);
+    var dur = clamp(d0 * 1.15, 850, 1700), t0 = performance.now(), flip = g0[0] < a[0];
+    cancelAnimationFrame(raf);
+    (function step(t) {
+      var k = clamp((t - t0) / dur, 0, 1), e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, g = foot(to);
+      var lift = Math.min(180, d0 * 0.22), cx = (a[0] + g[0]) / 2, cy = Math.min(a[1], g[1]) - lift;
+      var x = (1 - e) * (1 - e) * a[0] + 2 * (1 - e) * e * cx + e * e * g[0];
+      var y = (1 - e) * (1 - e) * a[1] + 2 * (1 - e) * e * cy + e * e * g[1];
+      var h = a[2] + (g[2] - a[2]) * e;
+      if (k < 1) { draw(k > 0.9 ? 'land' : (Math.floor(t / 105) % 2 ? 'up' : 'down'), x, y, h, flip); raf = requestAnimationFrame(step); }
+      else { sitNow(to); check(); }
+    })(t0);
+  }
+  function want() {
+    return what.getBoundingClientRect().top < innerHeight * 0.62 ? shelfP : hero;
+  }
+  function check() {
+    if (!on || mode === 'fly') return;
+    var w = want();
+    if (w === at) return;
+    if (RM) sitNow(w); else fly(w);
+  }
+
+  var tk = 0;
+  function tick() { if (!tk) tk = requestAnimationFrame(function () { tk = 0; drift(); check(); }); }
+  if (hero && shelfP && what && !B.hasAttribute('data-no-magpie')) {
+    D.addEventListener('sp:landed', function () { if (!on && hero.classList.contains('landed')) { on = true; at = hero; check(); } });
+    if (hero.classList.contains('landed')) { on = true; at = hero; check(); }
+  }
+  addEventListener('scroll', tick, { passive: true });
+  addEventListener('resize', tick);
+  D.addEventListener('sp:remeasure', tick);
+  drift();
+})();
+</script>
+        <!-- <script>
             $(document).ready(function () {
             $("#menuBtn").click(function () {
                 $(this).toggleClass("is-active");
@@ -147,6 +228,6 @@
                 }
             });
         </script>
-        <span class="icur lt" aria-hidden="true" style="transform: translate3d(149.3px, 456.7px, 0px);"></span>
+        <span class="icur lt" aria-hidden="true" style="transform: translate3d(149.3px, 456.7px, 0px);"></span> -->
    </body>
     </html>

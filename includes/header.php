@@ -16,7 +16,7 @@
     <script>try{var n=performance.getEntriesByType('navigation')[0];if(!(n&&n.type==='back_forward')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('door-in')}catch(e){}</script>
     <script>if(location.protocol!=='file:')document.head.appendChild(document.createElement('style')).textContent='@media not (prefers-reduced-motion:reduce){@view-transition{navigation:auto}}'</script>
   </head>
-  <body data-page="home" data-no-magpie>
+  <body data-page="home">
      <header>
    <nav class="nav" aria-label="Main">
      <div class="nav-links">

@@ -1,5 +1,17 @@
 <?php include 'includes/header.php'; ?>
-
+<!-- Css -->
+<style>
+  section {
+        overflow: visible;
+  }
+  @media only screen and (max-width: 600px) {
+    section {
+        padding: 0px;
+        overflow: visible;
+    }
+  }
+</style>
+<!-- Css -->
 <div class="home-page">
   <section class="hm-hero" id="hero" aria-labelledby="hm-h1">
     <div class="hm-art">
@@ -797,6 +809,16 @@
     </div>
   </section>
 </div>
-<!-- <script src="/assets/site-assest/site.js"></script>
-<script src="./assets/site-assest/home.js"></script> -->
+
 <?php include 'includes/footer.php'; ?>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    if (window.sp && typeof window.sp.magpie === 'function') {
+        sp.magpie({ perch: '.ab-perch' });
+    }
+});
+</script>
+<script src="./assets/site-assest/home.js"></script>
+<script>
+    document.querySelector('.foot')?.setAttribute('data-ground', 'none');
+</script>

@@ -16,14 +16,7 @@
 @import url("../../uiframe/css/slick.css");
 @import url("../../uiframe/css/slick-theme.css");
 
-/* --------- pages CSS --------- */
-@import url("../site-assest/error.css"); 
-@import url("../site-assest/contact.css"); 
-@import url("../site-assest/page.css");
-@import url("../site-assest/site.css"); 
-@import url("../site-assest/home.css"); 
-@import url("../site-assest/account.css"); 
-@import url("../site-assest/commerce.css"); 
+
 
 /* --------- Developer CSS --------- */
 
@@ -36,6 +29,16 @@
 @import url("./diksha.css");
 @import url("./dev-alpha-style.css");
 @import url("./dev-alpha-responsive.css");
+
+
+/* --------- pages CSS --------- */
+@import url("../site-assest/error.css"); 
+@import url("../site-assest/contact.css");
+@import url("../site-assest/account.css"); 
+@import url("../site-assest/commerce.css");
+@import url("../site-assest/site.css"); 
+@import url("../site-assest/home.css");  
+@import url("../site-assest/page.css"); 
 
 /* ------------font family ---------- */
 
