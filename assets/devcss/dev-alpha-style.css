@@ -5,6 +5,137 @@
     opacity: 1;
 }
 
+.cur-cur-btn > button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font: 400 15px / 1.3 var(--sans);
+    padding: 6px 0;
+}
 
+.dropdown-menu{
+    list-style: none;
+    position: absolute;
+    right: -16px;
+    top: calc(100% + 14px);
+    min-width: 210px;
+    background: var(--paper-light) var(--grain) 0 0 / 400px 400px;
+    border: 2px solid var(--wood);
+    padding: 6px 0;
+    transform: translateY(-6px);
+    /* transition: opacity 0.25s ease-out, transform 0.25s ease-out, visibility 0s 0.25s; */
+    z-index: 60;
+    border-radius: 0px;
+    margin-top: 12px !important;
+    margin-left: -127px !important;
 
+}
+.drodown-menu li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 40px;
+    padding: 10px 16px;
+    cursor: pointer;
+    outline: 0;
+    white-space: nowrap;
+}
+ .dropdown-menu b {
+    width: 34px;
+    font: 500 14px / 1.3 var(--sans);
+}
+
+.dropdown-menu span {
+    flex: 1;
+    font: 400 13px / 1.3 var(--sans);
+    color: var(--mute);
+}
+.dropdown-menu li{
+    position: relative;
+}
+.dropdown-menu li.active::after {
+    transform: scale(1);
+}
+
+.dropdown-menu li::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: #b32a2a;
+    transform: scale(0);
+    transition: transform 0.25s var(--spring);
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    right: 20px;
+    margin: auto;
+
+}
+.dropdown-menu li:hover::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: #b32a2a;
+    transform: scale(1);
+    transition: transform 0.25s var(--spring);
+}
+.dropdown-menu li{
+    border-top: 1px solid rgba(58, 42, 30, 0.18);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 40px;
+    padding: 10px 16px;
+    cursor: pointer;
+    outline: 0;
+    white-space: nowrap;
+}
+.dropdown-menu li + li {
+    border-top: 1px solid rgba(58, 42, 30, 0.18);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 40px;
+    padding: 10px 16px;
+    cursor: pointer;
+    outline: 0;
+    white-space: nowrap;
+}
+.dropdown-item.active, .dropdown-item:active {
+    color: #1D201E;
+    text-decoration: none;
+    background-color: transparent;
+}
+.cur-cur-btn button svg {
+    width: 10px;
+    height: 10px;
+    transition: transform 0.3s ease-out;
+}
+.dropdown .btn{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font: 400 15px / 1.3 var(--sans);
+    padding: 6px 0;
+}
+.dropdown-toggle::after {
+    visibility: hidden;
+    display: none;
+}
+.dropdown > button i {
+    width: 6px;
+    height: 6px;
+    background: #b32a2a;
+}
+
+.cur-cur-btn button.show svg {
+    width: 10px;
+    height: 10px;
+    transition: transform 0.3s ease-out;
+    transform: rotate(180deg);
+}
+
+.btn.active, .btn.show{
+    border:0px;
+}
 

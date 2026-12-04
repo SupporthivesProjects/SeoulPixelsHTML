@@ -20,13 +20,13 @@
      <header>
    <nav class="nav" aria-label="Main">
      <div class="nav-links">
-       <a class="nav-link" href="shop.html" data-nav="shop">Shop</a>
-       <a class="nav-link" href="design-services.html" data-nav="services">Services</a>
-       <a class="nav-link" href="about.html" data-nav="about">About</a>
-       <a class="nav-link" href="faq.html" data-nav="faq">FAQ</a>
-       <a class="nav-link" href="contact.html" data-nav="contact">Contact</a>
+       <a class="nav-link" href="shop.php" data-nav="shop">Shop</a>
+       <a class="nav-link" href="design-services.php" data-nav="services">Services</a>
+       <a class="nav-link" href="about.php" data-nav="about">About</a>
+       <a class="nav-link" href="faq.php" data-nav="faq">FAQ</a>
+       <a class="nav-link" href="contact.php" data-nav="contact">Contact</a>
      </div>
-     <a class="logo" href="index.html" aria-label="Seoulpixel home">
+     <a class="logo" href="index.php" aria-label="Seoulpixel home">
        <span class="logo-seal" lang="ko" aria-hidden="true">
          <span>서</span>
          <span>울</span>
@@ -36,7 +36,7 @@
        <span class="logo-wm" aria-hidden="true">SEOULPIXEL</span>
      </a>
      <div class="nav-actions">
-       <div class="cur cur-div">
+       <div class="cur cur-div d-none">
          <button type="button" class="cur-btn" aria-haspopup="listbox" aria-expanded="true" aria-label="Currency">
            <i></i>
            <span data-cur-label="">USD</span>
@@ -71,9 +71,38 @@
            </li>
          </ul>
        </div>
-       <a href="log-in.html" data-auth="out">Sign in</a>
-       <a href="account-library.html" data-auth="in">Account</a>
-       <a class="nav-cart" href="cart.html">
+       <div class="cur-cur-btn">
+       <div class="dropdown">
+          <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i></i>
+            <span>USD</span>
+            <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <path d="M1.5 3.5 5 7l3.5-3.5"></path>
+            </svg>
+          </button>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item">
+              <b>GBP</b>
+              <span>Pound sterling</span>
+            </li>
+            <li class="dropdown-item active">
+              <b>GBP</b>
+              <span>Pound sterling</span>
+            </li>
+            <li class="dropdown-item">
+              <b>GBP</b>
+              <span>Pound sterling</span>
+            </li>
+            <li class="dropdown-item">
+              <b>GBP</b>
+              <span>Pound sterling</span>
+            </li>
+          </ul>
+        </div>
+       </div>
+       <a href="log-in.php" data-auth="out">Sign in</a>
+       <a href="account-library.php" data-auth="in">Account</a>
+       <a class="nav-cart" href="cart.php">
          <span class="d">Cart ( <span data-cart-count>0</span>) </span>
          <span class="m" aria-hidden="true">( <span data-cart-count>0</span>) </span>
        </a>
@@ -83,7 +112,7 @@
    </nav>
    <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
      <div class="menu-top">
-       <a class="logo" href="index.html" aria-label="Seoulpixel home">
+       <a class="logo" href="index.php" aria-label="Seoulpixel home">
          <span class="logo-seal" lang="ko" aria-hidden="true">
            <span>서</span>
            <span>울</span>
@@ -100,16 +129,16 @@
      <div class="menu-lattice" aria-hidden="true"></div>
      <div class="menu-pane">
        <div class="menu-links">
-         <a href="shop.html" data-nav="shop">Shop</a>
-         <a href="design-services.html" data-nav="services">Services</a>
-         <a href="about.html" data-nav="about">About</a>
-         <a href="faq.html" data-nav="faq">FAQ</a>
-         <a href="contact.html" data-nav="contact">Contact</a>
+         <a href="shop.php" data-nav="shop">Shop</a>
+         <a href="design-services.php" data-nav="services">Services</a>
+         <a href="about.php" data-nav="about">About</a>
+         <a href="faq.php" data-nav="faq">FAQ</a>
+         <a href="contact.php" data-nav="contact">Contact</a>
        </div>
        <div class="menu-account" data-auth="out">
          <div class="menu-btns">
-           <a class="ink-btn s" href="log-in.html">Sign in</a>
-           <a class="ink-btn s w" href="sign-up.html">Sign up</a>
+           <a class="ink-btn s" href="log-in.php">Sign in</a>
+           <a class="ink-btn s w" href="sign-up.php">Sign up</a>
          </div>
          <button type="button" class="menu-cur" data-menu-cur>
            <span class="caps">Currency</span>
@@ -123,9 +152,9 @@
          </div>
          <hr>
          <div class="acct">
-           <a href="account-library.html">Your library</a>
-           <a href="account-orders.html">Orders</a>
-           <a href="account-details.html">Account details</a>
+           <a href="account-library.php">Your library</a>
+           <a href="account-orders.php">Orders</a>
+           <a href="account-details.php">Account details</a>
          </div>
          <hr>
          <div class="foot-row">
