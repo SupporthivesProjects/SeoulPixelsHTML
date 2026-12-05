@@ -295,7 +295,7 @@
 }
 .hm-cloud2 .d1 {
   left: 33.28vw;
-  top: calc(100% - 21.88vw);
+  top: calc(100% - 21vw);
   width: 51.98vw;
   animation-duration: 30s;
   animation-direction: alternate-reverse;
@@ -319,7 +319,7 @@
 }
 .hm-cloud2 .d4 {
   left: -16.98vw;
-  top: calc(100% - 20.78vw);
+  top: calc(100% - 19vw);
   width: 35.99vw;
   animation-duration: 33s;
   animation-delay: -2s;
@@ -337,7 +337,7 @@
 }
 .hm-cloud3 .e2 {
   left: 15vw;
-  top: calc(100% - 8vw);
+  top: calc(100% - 10vw);
   width: 30vw;
   animation-duration: 23s;
   animation-direction: alternate-reverse;
@@ -346,7 +346,7 @@
 }
 .hm-cloud3 .e3 {
   left: 58vw;
-  top: calc(100% - 9vw);
+  top: calc(100% - 10vw);
   width: 32vw;
   animation-duration: 29s;
   animation-delay: -9s;
@@ -2385,3 +2385,6 @@ body[data-page="home"] .foot {
     padding: 40px 0;
   }
 }
+
+
+

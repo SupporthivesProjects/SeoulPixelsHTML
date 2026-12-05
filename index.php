@@ -3,6 +3,7 @@
 <style>
   section {
         overflow: visible;
+        z-index: unset;
   }
   @media only screen and (max-width: 600px) {
     section {
@@ -275,164 +276,42 @@
     <img class="cl d4" src="assets/img/cloud-6.png" width="1200" height="388" alt="">
   </div>
   <section class="hm-steps" aria-labelledby="hm-steps-h">
-    <div class="hm-water" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="gs" data-g="">
-        <small>02</small>
-        <u></u>
-        <b lang="ko">과정</b>
-        <i></i>
-      </div>
-      <p class="hm-mseal" data-r="" aria-hidden="true">
-        <small>02</small>
-        <u></u>
-        <b lang="ko">과정</b>
-        <i></i>
-      </p>
-      <h2 class="h2" id="hm-steps-h" data-l="">
-        <span class="ln">
-          <span style="--d: 0s;">Three steps from browsing to your library.</span>
-        </span>
-      </h2>
-      <ol class="hm-stones" data-reveal="">
-        <li class="hm-stone" style="--rock-h: 167px;">
-          <div class="hm-rock">
-            <i class="ring"></i>
-            <i class="ring r2"></i>
-            <img src="assets/img/stone-1.png" width="600" height="333" alt="" loading="lazy">
-            <b lang="ko" aria-hidden="true">일</b>
-          </div>
-          <h3 class="h4">Choose what you need</h3>
-          <p>Browse five categories and add what you need to your cart. The price you see is the whole price.</p>
-        </li>
-        <li class="hm-stone" style="--rock-h: 178px;">
-          <div class="hm-rock">
-            <i class="ring"></i>
-            <i class="ring r2"></i>
-            <img src="assets/img/stone-2.png" width="600" height="356" alt="" loading="lazy">
-            <b lang="ko" aria-hidden="true">이</b>
-          </div>
-          <h3 class="h4">Sign in and pay</h3>
-          <p>Create an account at checkout. Payment runs through a secure provider, so your card details never reach us.</p>
-        </li>
-        <li class="hm-stone" style="--rock-h: 166px;">
-          <div class="hm-rock">
-            <i class="ring"></i>
-            <i class="ring r2"></i>
-            <img src="assets/img/stone-3.png" width="600" height="332" alt="" loading="lazy">
-            <b lang="ko" aria-hidden="true">삼</b>
-            <i class="hm-perch" data-at="stone"></i>
-          </div>
-          <h3 class="h4">Keep it in your library</h3>
-          <p>Your files and invoices wait in your account library, ready to download again whenever you need them.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-  <section class="hm-studio" aria-labelledby="hm-studio-h">
-    <i class="tear down" style="--tear:var(--paper)" aria-hidden="true"></i>
-    <div class="hm-tex" aria-hidden="true"></div>
-    <div class="hm-bloom" aria-hidden="true"></div>
-    <div class="hm-big" lang="ko" aria-hidden="true">
-      <span>작</span>
-      <span>업</span>
-      <span>실</span>
-    </div>
-    <div class="wrap">
-      <div class="gs" data-g="">
-        <small>03</small>
-        <u></u>
-        <b lang="ko">작업실</b>
-        <i></i>
-      </div>
-      <p class="hm-mseal" data-r="" aria-hidden="true">
-        <small>03</small>
-        <u></u>
-        <b lang="ko">작업실</b>
-        <i></i>
-      </p>
-      <div class="hm-studio-head">
-        <h2 class="h2" id="hm-studio-h" data-l="">
-          <span class="ln">
-            <span style="--d: 0s;">Bespoke design, when you want it built.</span>
-          </span>
-        </h2>
-        <div class="hm-side" data-r="" style="--d:.2s">
-          <p>Five services, run by the same people who write the courses and make the templates.</p>
-          <a class="ink-btn r" href="design-services.html">Work with the studio</a>
-        </div>
-      </div>
-      <div class="hm-screen" id="hm-screen" data-reveal="">
-        <a class="hm-pnl" href="design-services.html?service=ui" data-n="1">
-          <span class="hm-pnl-copy">
-            <b>User interface</b>
-            <span>Screens, systems and components, built to ship.</span>
-          </span>
-          <span class="hm-pnl-ft">
-            <span class="n">01</span>
-            <span class="k" lang="ko">
-              <span>화</span>
-              <span>면</span>
-            </span>
-          </span>
-        </a>
-        <a class="hm-pnl" href="design-services.html?service=ux" data-n="2">
-          <span class="hm-pnl-copy">
-            <b>User experience</b>
-            <span>Flows, research and prototypes before anything is drawn.</span>
-          </span>
-          <span class="hm-pnl-ft">
-            <span class="n">02</span>
-            <span class="k" lang="ko">
-              <span>경</span>
-              <span>험</span>
-            </span>
-          </span>
-        </a>
-        <a class="hm-pnl" href="design-services.html?service=illustration" data-n="3">
-          <span class="hm-pnl-copy">
-            <b>Illustration</b>
-            <span>Drawn work with a point of view, made for your product.</span>
-          </span>
-          <span class="hm-pnl-ft">
-            <span class="n">03</span>
-            <span class="k" lang="ko">
-              <span>그</span>
-              <span>림</span>
-            </span>
-          </span>
-        </a>
-        <a class="hm-pnl" href="design-services.html?service=e-commerce" data-n="4">
-          <span class="hm-pnl-copy">
-            <b>E-commerce</b>
-            <span>Stores, product pages and checkouts, designed end to end.</span>
-          </span>
-          <span class="hm-pnl-ft">
-            <span class="n">04</span>
-            <span class="k" lang="ko">
-              <span>상</span>
-              <span>점</span>
-            </span>
-          </span>
-        </a>
-        <a class="hm-pnl" href="design-services.html?service=ab-testing" data-n="5">
-          <span class="hm-pnl-copy">
-            <b>AB testing</b>
-            <span>Variants designed, measured and read with you.</span>
-          </span>
-          <span class="hm-pnl-ft">
-            <span class="n">05</span>
-            <span class="k" lang="ko">
-              <span>실</span>
-              <span>험</span>
-            </span>
-          </span>
-        </a>
-      </div>
-      <div class="hm-dots" id="hm-screen-dots" aria-hidden="true"></div>
-      <a class="ink-btn r full hm-studio-m" href="design-services.html">Work with the studio</a>
-    </div>
-  </section>
+ <div class="hm-water" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="gs" data-g><small>02</small><u></u><b lang="ko">과정</b><i></i></div>
+  <p class="hm-mseal" data-r aria-hidden="true"><small>02</small><u></u><b lang="ko">과정</b><i></i></p>
+  <h2 class="h2" id="hm-steps-h" data-l><span class="ln"><span>Three steps from browsing to your library.</span></span></h2>
+  <ol class="hm-stones" data-reveal>
+   <li class="hm-stone"><div class="hm-rock"><i class="ring"></i><i class="ring r2"></i><img src="assets/img/stone-1.png" width="600" height="333" alt="" loading="lazy"><b lang="ko" aria-hidden="true">일</b></div><h3 class="h4">Choose what you need</h3><p>Browse five categories and add what you need to your cart. The price you see is the whole price.</p></li>
+   <li class="hm-stone"><div class="hm-rock"><i class="ring"></i><i class="ring r2"></i><img src="assets/img/stone-2.png" width="600" height="356" alt="" loading="lazy"><b lang="ko" aria-hidden="true">이</b></div><h3 class="h4">Sign in and pay</h3><p>Create an account at checkout. Payment runs through a secure provider, so your card details never reach us.</p></li>
+   <li class="hm-stone"><div class="hm-rock"><i class="ring"></i><i class="ring r2"></i><img src="assets/img/stone-3.png" width="600" height="332" alt="" loading="lazy"><b lang="ko" aria-hidden="true">삼</b><i class="hm-perch" data-at="stone"></i></div><h3 class="h4">Keep it in your library</h3><p>Your files and invoices wait in your account library, ready to download again whenever you need them.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="hm-studio" aria-labelledby="hm-studio-h">
+ <i class="tear down" style="--tear:var(--paper)" aria-hidden="true"></i>
+ <div class="hm-tex" aria-hidden="true"></div>
+ <div class="hm-bloom" aria-hidden="true"></div>
+ <div class="hm-big" lang="ko" aria-hidden="true"><span>작</span><span>업</span><span>실</span></div>
+ <div class="wrap">
+  <div class="gs" data-g><small>03</small><u></u><b lang="ko">작업실</b><i></i></div>
+  <p class="hm-mseal" data-r aria-hidden="true"><small>03</small><u></u><b lang="ko">작업실</b><i></i></p>
+  <div class="hm-studio-head">
+   <h2 class="h2" id="hm-studio-h" data-l><span class="ln"><span>Bespoke design, when you want it built.</span></span></h2>
+   <div class="hm-side" data-r style="--d:.2s"><p>Five services, run by the same people who write the courses and make the templates.</p><a class="ink-btn r" href="design-services.html">Work with the studio</a></div>
+  </div>
+  <div class="hm-screen" id="hm-screen" data-reveal>
+   <a class="hm-pnl" href="design-services.html?service=ui" data-n="1"><span class="hm-pnl-copy"><b>User interface</b><span>Screens, systems and components, built to ship.</span></span><span class="hm-pnl-ft"><span class="n">01</span><span class="k" lang="ko"><span>화</span><span>면</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=ux" data-n="2"><span class="hm-pnl-copy"><b>User experience</b><span>Flows, research and prototypes before anything is drawn.</span></span><span class="hm-pnl-ft"><span class="n">02</span><span class="k" lang="ko"><span>경</span><span>험</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=illustration" data-n="3"><span class="hm-pnl-copy"><b>Illustration</b><span>Drawn work with a point of view, made for your product.</span></span><span class="hm-pnl-ft"><span class="n">03</span><span class="k" lang="ko"><span>그</span><span>림</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=e-commerce" data-n="4"><span class="hm-pnl-copy"><b>E-commerce</b><span>Stores, product pages and checkouts, designed end to end.</span></span><span class="hm-pnl-ft"><span class="n">04</span><span class="k" lang="ko"><span>상</span><span>점</span></span></span></a>
+   <a class="hm-pnl" href="design-services.html?service=ab-testing" data-n="5"><span class="hm-pnl-copy"><b>AB testing</b><span>Variants designed, measured and read with you.</span></span><span class="hm-pnl-ft"><span class="n">05</span><span class="k" lang="ko"><span>실</span><span>험</span></span></span></a>
+  </div>
+  <div class="hm-dots" id="hm-screen-dots" aria-hidden="true"></div>
+  <a class="ink-btn r full hm-studio-m" href="design-services.html">Work with the studio</a>
+ </div>
+</section>
   <section class="hm-cat" id="hs" aria-labelledby="hm-cat-h">
     <i class="tear" style="--tear:var(--paper)" aria-hidden="true"></i>
     <div class="hm-stk">
