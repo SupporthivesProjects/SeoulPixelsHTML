@@ -61,13 +61,16 @@
           <span>I agree to the <a href="terms.html">Terms and Conditions</a> and the <a href="privacy.html">Privacy Policy</a>. </span>
         </label>
         <div class="ct-send">
-          <button type="button" class="captcha" data-captcha="" role="checkbox" aria-checked="false">
-            <i></i>
-            <span>I'm not a robot</span>
-            <small>reCAPTCHA</small>
-          </button>
-          <button class="ink-btn">Send message</button>
-        </div>
+    <button type="button" class="captcha" data-captcha="" role="checkbox" aria-checked="false">
+        <i></i>
+        <span>I'm not a robot</span>
+        <small>reCAPTCHA</small>
+    </button>
+
+    <button type="button" class="ink-btn" data-popup="message-sent">
+        Send message
+    </button>
+</div>
       </form>
       <div class="ct-studio v" data-r="" style="--d:.55s">
         <h2 class="ct-h3">The studio.</h2>
@@ -97,5 +100,23 @@
     </div>
   </section>
 </div>
+<div class="pop" id="messagePopup">
+    <div class="pop-box" role="dialog" aria-modal="true" aria-labelledby="pop-title" tabindex="-1">
 
+        <svg class="pop-rod" viewBox="0 0 520 74" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0.2 74L260.2 4L520.2 74" vector-effect="non-scaling-stroke"/>
+            <rect x="256.2" width="8" height="8"/>
+        </svg>
+
+        <div class="pop-paper">
+            <img class="pop-art" src="assets/img/popup-message-sent.jpg" alt="Magpie carrying a letter">
+
+            <div class="pop-content">
+                <h2 id="pop-title">Message sent</h2>
+                <p>A person reads it and replies to your email.</p>
+                <button type="button" class="ink-btn full" data-pop-close>Close</button>
+            </div>
+        </div>
+    </div>
+</div>
 <?php include 'includes/footer.php'; ?>

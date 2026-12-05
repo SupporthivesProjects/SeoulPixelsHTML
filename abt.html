@@ -1,282 +1,303 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SEOULPIXEL</title>
-    <meta name="description" content="What we keep about you, why we keep it, and what you can ask us to do with it.">
-    <link rel="icon" href="./assets/logos/mark-amber.svg" type="image/svg+xml">
-    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="./assets/favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="stylesheet" href="./assets/devcss/mainBase.css">
-    <script>try{var n=performance.getEntriesByType('navigation')[0];if(!(n&&n.type==='back_forward')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('door-in')}catch(e){}</script>
-    <script>if(location.protocol!=='file:')document.head.appendChild(document.createElement('style')).textContent='@media not (prefers-reduced-motion:reduce){@view-transition{navigation:auto}}'</script>
-  </head>
-  <body data-page="about">
-     <header>
-   <nav class="nav" aria-label="Main">
-     <div class="nav-links">
-       <a class="nav-link" href="shop.html" data-nav="shop">Shop</a>
-       <a class="nav-link" href="design-services.html" data-nav="services">Services</a>
-       <a class="nav-link" href="about.html" data-nav="about">About</a>
-       <a class="nav-link" href="faq.html" data-nav="faq">FAQ</a>
-       <a class="nav-link" href="contact.html" data-nav="contact">Contact</a>
-     </div>
-     <a class="logo" href="index.html" aria-label="Seoulpixel home">
-       <span class="logo-seal" lang="ko" aria-hidden="true">
-         <span>서</span>
-         <span>울</span>
-         <span>픽</span>
-         <span>셀</span>
-       </span>
-       <span class="logo-wm" aria-hidden="true">SEOULPIXEL</span>
-     </a>
-     <div class="nav-actions">
-       <div class="cur cur-div">
-         <button type="button" class="cur-btn" aria-haspopup="listbox" aria-expanded="true" aria-label="Currency">
-           <i></i>
-           <span data-cur-label="">USD</span>
-           <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-             <path d="M1.5 3.5 5 7l3.5-3.5"></path>
-           </svg>
-         </button>
-         <ul class="cur-list" role="listbox" aria-label="Currency" data-currency="">
-           <li role="option" tabindex="-1" data-v="USD" aria-selected="true">
-             <b>USD</b>
-             <span>US dollar</span>
-           </li>
-           <li role="option" tabindex="-1" data-v="AUD" aria-selected="false">
-             <b>AUD</b>
-             <span>Australian dollar</span>
-           </li>
-           <li role="option" tabindex="-1" data-v="CAD" aria-selected="false">
-             <b>CAD</b>
-             <span>Canadian dollar</span>
-           </li>
-           <li role="option" tabindex="-1" data-v="EUR" aria-selected="false">
-             <b>EUR</b>
-             <span>Euro</span>
-           </li>
-           <li role="option" tabindex="-1" data-v="GBP" aria-selected="false">
-             <b>GBP</b>
-             <span>Pound sterling</span>
-           </li>
-           <li role="option" tabindex="-1" data-v="GBP" aria-selected="false">
-             <b>vij</b>
-             <span>Pound sterling</span>
-           </li>
-         </ul>
-       </div>
-       <a href="log-in.html" data-auth="out">Sign in</a>
-       <a href="account-library.html" data-auth="in">Account</a>
-       <a class="nav-cart" href="cart.html">
-         <span class="d">Cart ( <span data-cart-count>0</span>) </span>
-         <span class="m" aria-hidden="true">( <span data-cart-count>0</span>) </span>
-       </a>
-       <button type="button" class="nav-burger" data-menu-open aria-expanded="false" aria-controls="menu">Menu <i></i>
-       </button>
-     </div>
-   </nav>
-   <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
-     <div class="menu-top">
-       <a class="logo" href="index.html" aria-label="Seoulpixel home">
-         <span class="logo-seal" lang="ko" aria-hidden="true">
-           <span>서</span>
-           <span>울</span>
-           <span>픽</span>
-           <span>셀</span>
-         </span>
-         <span class="logo-wm" aria-hidden="true">SEOULPIXEL</span>
-       </a>
-       <button type="button" class="menu-close" data-menu-close>Close <svg viewBox="0 0 14 14" aria-hidden="true">
-           <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.5" fill="none" />
-         </svg>
-       </button>
-     </div>
-     <div class="menu-lattice" aria-hidden="true"></div>
-     <div class="menu-pane">
-       <div class="menu-links">
-         <a href="shop.html" data-nav="shop">Shop</a>
-         <a href="design-services.html" data-nav="services">Services</a>
-         <a href="about.html" data-nav="about">About</a>
-         <a href="faq.html" data-nav="faq">FAQ</a>
-         <a href="contact.html" data-nav="contact">Contact</a>
-       </div>
-       <div class="menu-account" data-auth="out">
-         <div class="menu-btns">
-           <a class="ink-btn s" href="log-in.html">Sign in</a>
-           <a class="ink-btn s w" href="sign-up.html">Sign up</a>
-         </div>
-         <button type="button" class="menu-cur" data-menu-cur>
-           <span class="caps">Currency</span>
-           <b data-cur-label>USD</b>
-         </button>
-       </div>
-       <div class="menu-card menu-signed" data-auth="in">
-         <div class="who">
-           <b data-user-name>John Smith</b>
-           <span data-user-email>john@example.com</span>
-         </div>
-         <hr>
-         <div class="acct">
-           <a href="account-library.html">Your library</a>
-           <a href="account-orders.html">Orders</a>
-           <a href="account-details.html">Account details</a>
-         </div>
-         <hr>
-         <div class="foot-row">
-           <button type="button" class="menu-cur" data-menu-cur>
-             <span class="caps">Currency</span>
-             <b data-cur-label>USD</b>
-           </button>
-           <button type="button" class="ink-btn s w" data-signout>Log out</button>
-         </div>
-       </div>
-       <div class="menu-card menu-curs">
-         <p class="caps">Choose a currency</p>
-         <ul class="cur-list" role="listbox" aria-label="Currency"></ul>
-       </div>
-     </div>
-   </div>
- </header>
-    <main>
-<section class="ab-hero" aria-labelledby="ab-h">
- <div class="ab-copy">
-  <h1 class="ab-h1" id="ab-h" data-l><span class="ln"><span>About the studio.</span></span></h1>
-  <p class="ab-sub" data-r style="--d:.3s">A small design studio that sells what it learns.</p>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop · Seoulpixel</title>
+<meta name="description" content="E-books, video courses, software, templates and audiobooks from the studio. Bought once, kept for good.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>try{if(Date.now()-JSON.parse(sessionStorage.getItem('sp.pt')).t<9000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-in')}catch(e){}</script>
+<link rel="stylesheet" href="assets/devcss/mainBase.css">
+<style>
+body{background:#fff}
+.shop-hero{position:relative;background:var(--grey);padding:calc(var(--nav-h) + 93px) var(--g) 53px}
+.shop-sheet{position:relative;display:flex;align-items:center;justify-content:space-between;gap:48px;min-height:374px;padding:30px clamp(40px,7.2%,102px) 30px clamp(40px,7.2%,104px);background:#fff}
+.shop-sheet::before,.shop-sheet::after{content:'';position:absolute;left:0;right:0;height:30px;background:url(assets/img/brocade.jpg) center/100% 100% no-repeat}
+.shop-sheet::before{top:0}.shop-sheet::after{bottom:0}
+.shop-end{position:absolute;top:-53px;width:35px;height:480px;max-width:none;object-fit:cover;z-index:1}
+.shop-end.l{left:-26px}.shop-end.r{right:-26px}
+.shop-seal{position:absolute;left:calc(50% + .5px);top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;padding:6px;background:var(--red);color:#fff;font:700 11px/1.2 var(--seal)}
+.shop-h{font:400 clamp(48px,4.4vw,84px)/1.2 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.shop-lead{max-width:442px;flex:0 1 442px;font:400 19px/1.65 var(--sans);color:var(--text);text-wrap:balance}
+.shop-perch{position:absolute;right:calc(var(--g) + 38px);top:139px;width:109px;height:151px;z-index:3}
+.shop-tear{margin-top:0}
+.shop-drops{display:none}
+.shop-drops .field-value.ph{color:inherit}
+.shop-empty[hidden],.shop-pager[hidden],.shop-rack[hidden]{display:none}
+.shop-body{display:flex;align-items:flex-start;gap:64px;padding:40px var(--g) 120px;background:#fff}
+.shop-index{flex:none;width:280px;display:flex;flex-direction:column;gap:40px}
+.shop-group{display:flex;flex-direction:column;gap:12px}
+.shop-cats{display:flex;flex-direction:column;gap:12px}
+.shop-cat{display:flex;align-items:center;gap:16px;width:100%;padding:4px 0;text-align:left;white-space:nowrap}
+.shop-cat i{flex:none;width:20px;height:48px;background:var(--c);transition:transform .45s var(--out);transform-origin:50% 100%}
+.shop-cat span{flex:1;display:flex;flex-direction:column;gap:2px}
+.shop-cat b{font:400 22px/1.25 var(--serif);color:var(--text);transition:color .3s}
+.shop-cat small{font:400 13px/1.3 var(--sans);color:var(--mute)}
+.shop-cat::after{content:'';flex:none;width:8px;height:8px;background:var(--red);transform:scale(0) rotate(-12deg);transition:transform .3s var(--spring)}
+.shop-cat:hover i{transform:scaleY(1.08)}
+.shop-cat:hover b{color:var(--ink)}
+.shop-cat[aria-pressed=true] b{color:var(--red)}
+.shop-cat[aria-pressed=true]::after{transform:none}
+.shop-chips{display:flex;flex-wrap:wrap;gap:8px}
+.shop-chip{padding:6px 12px;border:1px solid var(--ink);font:400 14px/1.6 var(--sans);color:var(--ink);transition:background .25s,color .25s}
+.shop-chip:hover{background:var(--paper-light)}
+.shop-chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.shop-products{flex:1;min-width:0;display:flex;flex-direction:column;gap:32px}
+.shop-tools{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.shop-search{width:260px}.shop-sort{width:200px}
+.shop-search .field-input::-webkit-search-cancel-button{-webkit-appearance:none}
+.shop-empty{padding:40px 0}
+.shop-next{font-family:var(--sans);white-space:nowrap}
+.pager-pages .tab{cursor:pointer}
+@media (max-width:1279px){.shop-index{width:220px}.shop-body{gap:40px}}
+@media (max-width:1100px){
+ .shop-hero{padding-top:calc(var(--nav-h) + 72px)}
+ .shop-sheet{min-height:320px}
+ .shop-lead{font-size:18px;max-width:340px}
+ .shop-perch{top:calc(var(--nav-h) + 4px)}
+}
+@media (max-width:1023px){.shop-perch{top:calc(var(--nav-h) + 20px)}}
+@media (max-width:820px){
+ .shop-hero{padding:calc(var(--nav-h) + 64px) 32px 40px}
+ .shop-sheet{flex-direction:column;justify-content:flex-start;align-items:center;gap:0;min-height:280px;padding:47px 39px 44px;text-align:center}
+ .shop-sheet::before,.shop-sheet::after{height:22px}
+ .shop-end{top:-40px;width:26px;height:360px}
+ .shop-end.l{left:-18px}.shop-end.r{right:-18px}
+ .shop-seal{position:static;transform:none;margin-bottom:23px}
+ .shop-h{font-size:40px}
+ .shop-lead{flex:none;margin-top:8px;font-size:15px;line-height:1.6}
+ .shop-perch{right:38px;top:calc(var(--nav-h) + 28px);width:49px;height:68px}
+ .shop-body{flex-direction:column;align-items:stretch;gap:0;padding:32px 0 56px}
+ .shop-index,.shop-products{display:contents}
+ .shop-group .caps{display:none}
+ .shop-tools{order:1;flex-direction:column;align-items:stretch;gap:12px;padding:0 24px 24px}
+ .shop-search,.shop-sort{width:auto}
+ .shop-tools{position:relative;z-index:6}
+ .shop-cats-wrap,.shop-subs-wrap{display:none}
+ .shop-drops{order:2;position:relative;z-index:5;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 24px}
+ .shop-rack{order:4;padding:40px 24px 0}
+ .shop-empty{order:4;padding:40px 24px 0}
+ .shop-pager{order:5;padding:40px 24px 0}
+}
+@media (min-width:600px) and (max-width:820px){.shop-rack{padding-left:calc(50% - 220px);padding-right:calc(50% - 220px)}}
+@media (prefers-reduced-motion:reduce){.shop-cat i,.shop-cat::after,.shop-chip{transition:none}}
+</style>
+<script>if(location.protocol!=='file:')document.head.appendChild(document.createElement('style')).textContent='@media not (prefers-reduced-motion:reduce){@view-transition{navigation:auto}}'</script>
+</head>
+<body data-page="shop">
+
+<nav class="nav" aria-label="Main">
+ <div class="nav-links">
+  <a class="nav-link" href="shop.html" data-nav="shop">Shop</a>
+  <a class="nav-link" href="design-services.html" data-nav="services">Services</a>
+  <a class="nav-link" href="about.html" data-nav="about">About</a>
+  <a class="nav-link" href="faq.html" data-nav="faq">FAQ</a>
+  <a class="nav-link" href="contact.html" data-nav="contact">Contact</a>
  </div>
- <div class="ab-screen" data-r="rise" style="--d:.45s">
-  <picture><source media="(max-width:820px)" srcset="assets/img/pages/about/screen-m.jpg" width="718" height="460"><img src="assets/img/pages/about/screen.jpg" width="3024" height="820" alt="A folding screen painted with a Korean courtyard"></picture>
-  <span class="ab-perch" data-perch aria-hidden="true"></span>
+ <a class="logo" href="index.html" aria-label="Seoulpixel home"><span class="logo-seal" lang="ko" aria-hidden="true"><span>서</span><span>울</span><span>픽</span><span>셀</span></span><span class="logo-wm" aria-hidden="true">SEOULPIXEL</span></a>
+ <div class="nav-actions">
+  <div class="cur"><button type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Currency"><i></i><span data-cur-label>USD</span><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5"/></svg></button><ul class="cur-list" role="listbox" aria-label="Currency"></ul></div>
+  <a href="log-in.html" data-auth="out">Sign in</a>
+  <a href="account-library.html" data-auth="in">Account</a>
+  <a class="nav-cart" href="cart.html"><span class="d">Cart (<span data-cart-count>0</span>)</span><span class="m" aria-hidden="true">(<span data-cart-count>0</span>)</span></a>
+  <button type="button" class="nav-burger" data-menu-open aria-expanded="false" aria-controls="menu">Menu<i></i></button>
  </div>
+</nav>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+ <div class="menu-top"><a class="logo" href="index.html" aria-label="Seoulpixel home"><span class="logo-seal" lang="ko" aria-hidden="true"><span>서</span><span>울</span><span>픽</span><span>셀</span></span><span class="logo-wm" aria-hidden="true">SEOULPIXEL</span></a><button type="button" class="menu-close" data-menu-close>Close <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button></div>
+ <div class="menu-lattice" aria-hidden="true"></div>
+ <div class="menu-pane">
+  <div class="menu-links">
+   <a href="shop.html" data-nav="shop">Shop</a>
+   <a href="design-services.html" data-nav="services">Services</a>
+   <a href="about.html" data-nav="about">About</a>
+   <a href="faq.html" data-nav="faq">FAQ</a>
+   <a href="contact.html" data-nav="contact">Contact</a>
+  </div>
+  <div class="menu-account" data-auth="out">
+   <div class="menu-btns"><a class="ink-btn s" href="log-in.html">Sign in</a><a class="ink-btn s w" href="sign-up.html">Sign up</a></div>
+   <button type="button" class="menu-cur" data-menu-cur><span class="caps">Currency</span><b data-cur-label>USD</b></button>
+  </div>
+  <div class="menu-card menu-signed" data-auth="in">
+   <div class="who"><b data-user-name>John Smith</b><span data-user-email>john@example.com</span></div>
+   <hr>
+   <div class="acct"><a href="account-library.html">Your library</a><a href="account-orders.html">Orders</a><a href="account-details.html">Account details</a></div>
+   <hr>
+   <div class="foot-row"><button type="button" class="menu-cur" data-menu-cur><span class="caps">Currency</span><b data-cur-label>USD</b></button><button type="button" class="ink-btn s w" data-signout>Log out</button></div>
+  </div>
+  <div class="menu-card menu-curs"><p class="caps">Choose a currency</p><ul class="cur-list" role="listbox" aria-label="Currency"></ul></div>
+ </div>
+</div>
+
+<main>
+<section class="shop-hero" aria-labelledby="shop-h">
+ <div class="shop-sheet" data-r="rise">
+  <img class="shop-end l" src="assets/img/scroll-end-left.png" width="86" height="1180" alt="">
+  <img class="shop-end r" src="assets/img/scroll-end-left.png" width="86" height="1180" alt="">
+  <span class="shop-seal" lang="ko" aria-hidden="true"><span>상</span><span>점</span></span>
+  <h1 class="shop-h" id="shop-h" data-l><span class="ln"><span>The shop.</span></span></h1>
+  <p class="shop-lead" data-r style="--d:.35s">E-books, video courses, software, templates and audiobooks. Bought once, kept for good.</p>
+ </div>
+ <span class="shop-perch" data-perch aria-hidden="true"></span>
 </section>
-<i class="tear ab-tear" style="--tear:var(--grey)"></i>
-<section class="ab-what" aria-labelledby="ab-what-h">
- <h2 class="ab-h2 ab-what-hm" aria-hidden="true">What we are.</h2>
- <div class="ab-shelf" data-r="rise"><i class="ab-shelf-box" aria-hidden="true"></i><img src="assets/img/pages/about/shelf-cut.png" width="793" height="1200" alt="A wooden shelf of bound books, brushes and a vase" loading="lazy"><span class="ab-shelf-perch" data-perch aria-hidden="true"><img class="pie-landed" src="assets/img/magpie-landed.png" width="436" height="606" alt=""></span></div>
- <div class="ab-what-text">
-  <h2 class="ab-h2" id="ab-what-h" data-l><span class="ln"><span>What we are.</span></span></h2>
-  <p class="ab-p" data-r style="--d:.15s">Seoulpixel is a design studio with a shop attached. The shop came first. The e-books, courses, templates and software are the notes we kept while doing client work, cleaned up and made useful to someone else.</p>
-  <p class="ab-p" data-r style="--d:.25s">Every resource started as a fix for a real problem: a layout that kept breaking, a handover that kept going wrong, a tool we kept wishing existed. If it saved us an afternoon, it went on the shelf.</p>
-  <p class="ab-p" data-r style="--d:.35s">The studio is the same people. Brief us when you want the thing built rather than learned, and we build it with you.</p>
-  <hr class="ab-rule" data-r="fade" style="--d:.4s">
-  <ul class="ab-points">
-   <li data-r style="--d:.45s"><span class="ab-mark" lang="ko" aria-hidden="true">상</span><span class="ab-pt"><b>The shop</b><span>Bought once, kept for good.</span></span></li>
-   <li data-r style="--d:.55s"><span class="ab-mark" lang="ko" aria-hidden="true">작</span><span class="ab-pt"><b>The work</b><span>Made from real client briefs.</span></span></li>
-   <li data-r style="--d:.65s"><span class="ab-mark" lang="ko" aria-hidden="true">사</span><span class="ab-pt"><b>The people</b><span>One studio behind both halves.</span></span></li>
-  </ul>
+<i class="tear shop-tear" style="--tear:var(--grey)"></i>
+<section class="shop-body" aria-label="Resources">
+ <div class="shop-index">
+  <div class="shop-group shop-cats-wrap" data-r style="--d:.2s">
+   <p class="caps">Categories</p>
+   <div class="shop-cats" role="group" aria-label="Categories"></div>
+  </div>
+  <div class="shop-group shop-subs-wrap" data-r style="--d:.3s">
+   <p class="caps">Subject</p>
+   <div class="shop-chips" role="group" aria-label="Subject"></div>
+  </div>
  </div>
-</section>
-<i class="ab-brocade" aria-hidden="true"></i>
-<section class="ab-how" aria-labelledby="ab-how-h">
- <h2 class="ab-h2" id="ab-how-h" data-l><span class="ln"><span>How we work.</span></span></h2>
- <ol class="ab-steps">
-  <li data-r style="--d:.15s"><span class="ab-marker"><span class="ab-mark big" lang="ko" aria-hidden="true">일</span><i></i></span><h3 class="ab-h3">You tell us what you need</h3><p>A page, a product, a brand, a problem. Plain words are enough; we ask the rest.</p></li>
-  <li data-r style="--d:.3s"><span class="ab-marker"><span class="ab-mark big" lang="ko" aria-hidden="true">이</span><i></i></span><h3 class="ab-h3">We agree the plan</h3><p>A written scope, a fixed quote and a start date. Nothing starts until you say yes.</p></li>
-  <li data-r style="--d:.45s"><span class="ab-marker last"><span class="ab-mark big" lang="ko" aria-hidden="true">삼</span><i></i></span><h3 class="ab-h3">You get the finished work</h3><p>Files you own, named and ready for whoever builds next, with a note on how to use them.</p></li>
- </ol>
-</section>
-<i class="ab-brocade" aria-hidden="true"></i>
-<section class="ab-who" aria-labelledby="ab-who-h">
- <div class="ab-who-intro">
-  <h2 class="ab-h2" id="ab-who-h" data-l><span class="ln"><span>Who it is for.</span></span></h2>
-  <p class="ab-p" data-r style="--d:.2s">Two kinds of people come through the door. The shop is built for one, the studio for the other.</p>
+ <div class="shop-products">
+  <div class="shop-tools" data-r style="--d:.1s">
+   <div class="field shop-search"><label class="field-box"><svg class="field-icon" viewBox="0 0 16 16" fill="none" stroke="#5C615D" stroke-width="1.4" aria-hidden="true"><path d="M12 7A5 5 0 1 1 2 7a5 5 0 0 1 10 0ZM10.5 10.5 14 14"/></svg><span class="field-copy"><span class="vh">Search by title</span><input class="field-input" type="search" name="q" placeholder="Search" autocomplete="off"></span></label></div>
+   <div class="field shop-sort"><div class="field-box field-select"><span class="field-copy"><span class="field-value"></span></span><svg viewBox="0 0 12 12" fill="none" stroke="#1D201E" stroke-width="1.68" aria-hidden="true"><path d="M1.8 4.2 6 8.4l4.2-4.2"/></svg><select data-select name="sort" aria-label="Sort"><option value="best">Best sellers</option><option value="low">Price low to high</option><option value="high">Price high to low</option><option value="new">Newest</option></select></div></div>
+  </div>
+  <div class="shop-drops" data-r style="--d:.2s">
+   <div class="field shop-drop"><div class="field-box field-select"><span class="field-copy"><span class="field-label vh">Categories</span><span class="field-value"></span></span><svg viewBox="0 0 12 12" fill="none" stroke="#1D201E" stroke-width="1.68" aria-hidden="true"><path d="M1.8 4.2 6 8.4l4.2-4.2"/></svg><select data-select name="cat" class="shop-cat-sel"><option value="">All resources</option><option value="e-books">E-books</option><option value="video-courses">Video courses</option><option value="software">Software</option><option value="templates">Templates</option><option value="audiobooks">Audiobooks</option></select></div></div>
+   <div class="field shop-drop"><div class="field-box field-select"><span class="field-copy"><span class="field-label vh">Subject</span><span class="field-value"></span></span><svg viewBox="0 0 12 12" fill="none" stroke="#1D201E" stroke-width="1.68" aria-hidden="true"><path d="M1.8 4.2 6 8.4l4.2-4.2"/></svg><select data-select name="subject" class="shop-sub-sel"><option value="">All subjects</option><option>Plugin</option><option>WordPress</option><option>Tips and tricks</option><option>Development</option><option>Design</option><option>HTML</option></select></div></div>
+  </div>
+  <div class="shop-rack" id="shop-rack" aria-live="polite"></div>
+  <p class="shop-empty lead" hidden>No resources match that search.</p>
+  <nav class="pager shop-pager" aria-label="Pages"><p class="pager-count caps" aria-live="polite">Showing 12 of 133</p><div class="pager-pages"></div><button type="button" class="seal-link shop-next"><b lang="ko" aria-hidden="true"><span>다</span><span>음</span></b>Next page</button></nav>
  </div>
- <div class="ab-cols">
-  <article class="ab-col" data-r style="--d:.2s"><span class="ab-frame"><img src="assets/img/pages/about/designers.jpg" width="944" height="708" alt="A carved woodblock beside a peony print" loading="lazy"></span><h3 class="ab-h3c">Designers</h3><p>People who build for clients and want a head start: a template to start from, a course that fills a gap, a tool that saves an afternoon. Made to be pulled apart, so the work you hand over looks like yours.</p></article>
-  <article class="ab-col" data-r style="--d:.35s"><span class="ab-frame"><img src="assets/img/pages/about/businesses.jpg" width="944" height="708" alt="A rolled scroll tied with a red cord" loading="lazy"></span><h3 class="ab-h3c">Businesses</h3><p>People who need the thing done once and properly. Brief the studio and you get a written scope, a fixed quote and a start date before anything begins, then files you own at the end. Nothing hidden.</p></article>
- </div>
-</section>
-<section class="ab-close" aria-labelledby="ab-close-h">
- <i class="ab-close-bg" aria-hidden="true"></i>
- <h2 class="ab-h2 ab-close-h" id="ab-close-h" data-l><span class="ln"><span>Start with a product, or start with a brief.</span></span></h2>
- <div class="btnrow ab-ctas" data-r style="--d:.25s"><a class="ink-btn" href="shop.html">Visit the shop</a><a class="ink-btn r" href="design-services.html">Brief the studio</a></div>
 </section>
 </main>
+
+<footer class="foot" data-ground="ink" data-ground-mobile="painting">
+ <div class="foot-bg" aria-hidden="true"></div>
+ <div class="foot-in">
+  <div class="foot-cols">
+   <div class="foot-brand">
+    <a class="logo dark" href="index.html" aria-label="Seoulpixel home"><span class="logo-seal" lang="ko" aria-hidden="true"><span>서</span><span>울</span><span>픽</span><span>셀</span></span><span class="logo-wm" aria-hidden="true">SEOULPIXEL</span></a>
+    <p>Tools for designers who care about craft.</p>
+    <p>24 Fenwick Street, Birmingham B3 2QD, United Kingdom</p>
+   </div>
+   <div class="foot-col"><h2 class="foot-h">Shop</h2><a href="shop.html?cat=e-books">E-books</a><a href="shop.html?cat=video-courses">Video courses</a><a href="shop.html?cat=software">Software</a><a href="shop.html?cat=templates">Templates</a><a href="shop.html?cat=audiobooks">Audiobooks</a></div>
+   <div class="foot-col"><h2 class="foot-h">Studio</h2><a href="design-services.html?service=ui">User interface</a><a href="design-services.html?service=ux">User experience</a><a href="design-services.html?service=illustration">Illustration</a><a href="design-services.html?service=e-commerce">E-commerce</a><a href="design-services.html?service=ab-testing">AB testing</a></div>
+   <div class="foot-col"><h2 class="foot-h">Company</h2><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="log-in.html" data-auth="out">Sign in</a><a href="account-library.html" data-auth="in">Account</a><a href="cart.html">Cart</a></div>
+   <div class="foot-pay"><h2 class="foot-h">We take</h2><span><img src="assets/img/visa.svg" width="32" height="32" alt="Visa"><img src="assets/img/mastercard.svg" width="32" height="32" alt="Mastercard"></span></div>
+  </div>
+  <div class="foot-rule"></div>
+  <div class="foot-bot"><p>© 2026 Seoulpixel. All rights reserved.</p><div class="foot-legal"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div></div>
+ </div>
+</footer>
 
 <script src="assets/site-assest/catalogue.js"></script>
 <script src="assets/site-assest/site.js"></script>
 <script>
 (function () {
-  var sp = window.sp, D = document, B = D.body;
-  if (!sp) return;
-  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
-  var hero = D.querySelector('.ab-perch'), shelfP = D.querySelector('.ab-shelf-perch'), what = D.querySelector('.ab-what');
-  var frames = [].slice.call(D.querySelectorAll('.ab-frame img'));
+  var C = window.CATALOGUE, $ = function (s, r) { return (r || document).querySelector(s); };
+  var SPINE = { '': 'var(--ink)', 'e-books': 'var(--red)', 'video-courses': 'var(--wood)', 'software': 'var(--text)', 'templates': 'var(--wash)', 'audiobooks': 'var(--wood-lt)' };
+  var cats = [{ name: 'All resources', slug: '', kr: '모두' }].concat(C.categories);
+  var q = new URLSearchParams(location.search);
+  var st = {
+    cat: cats.some(function (c) { return c.slug === q.get('cat'); }) ? q.get('cat') : '',
+    sub: C.subjects.indexOf(q.get('subject')) > -1 ? q.get('subject') : '',
+    q: q.get('q') || '',
+    sort: ['best', 'low', 'high', 'new'].indexOf(q.get('sort')) > -1 ? q.get('sort') : 'best',
+    page: Math.max(1, parseInt(q.get('page'), 10) || 1)
+  };
+  var catBox = $('.shop-cats'), chipBox = $('.shop-chips'), rackEl = $('#shop-rack'), pager = $('.shop-pager');
+  var catSel = $('.shop-cat-sel'), subSel = $('.shop-sub-sel');
+  var search = $('.shop-search input'), sort = $('.shop-sort select'), empty = $('.shop-empty');
+  var count = $('.pager-count', pager), pagesEl = $('.pager-pages', pager), nextBtn = $('.shop-next');
 
-  function drift() {
-    if (RM) return;
-    var vh = innerHeight;
-    frames.forEach(function (im) {
-      var f = im.parentNode, r = f.getBoundingClientRect();
-      if (r.bottom < -40 || r.top > vh + 40) return;
-      var p = clamp((r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2), -1, 1);
-      im.style.translate = '0 ' + (p * r.height * 0.07).toFixed(1) + 'px';
+  catBox.innerHTML = cats.map(function (c) {
+    return '<button type="button" class="shop-cat" data-cat="' + c.slug + '" style="--c:' + SPINE[c.slug] + '"><i aria-hidden="true"></i><span><b>' + c.name + '</b><small lang="ko">' + c.kr + '</small></span></button>';
+  }).join('');
+  chipBox.innerHTML = C.subjects.map(function (s) { return '<button type="button" class="shop-chip" data-sub="' + s + '">' + s + '</button>'; }).join('');
+  search.value = st.q;
+  sort.value = st.sort;
+  sort.dispatchEvent(new Event('change'));
+
+  function perPage() { return innerWidth <= 820 ? 6 : 12; }
+  function list() {
+    var name = st.cat ? cats.filter(function (c) { return c.slug === st.cat; })[0].name : '';
+    var term = st.q.trim().toLowerCase();
+    var out = C.resources.filter(function (r) {
+      return (!name || r.cat === name) && (!st.sub || r.subjects.indexOf(st.sub) > -1) && (!term || r.title.toLowerCase().indexOf(term) > -1);
     });
+    var by = {
+      best: function (a, b) { return a.rank - b.rank; },
+      low: function (a, b) { return a.usd - b.usd || a.rank - b.rank; },
+      high: function (a, b) { return b.usd - a.usd || a.rank - b.rank; },
+      'new': function (a, b) { return b.id < a.id ? -1 : 1; }
+    };
+    return out.sort(by[st.sort]);
   }
-
-  var PIE = { up: ['flap-up', 1.531, 0.58, 0.62, 0.79], down: ['flap-down', 1.5625, 0.58, 0.60, 0.79], land: ['landing', 1.376, 0.70, 0.94, 0.88] };
-  var FEET = [0.34, 0.56];
-  var bird = null, imgs = {}, shown = '', raf = 0, on = false, at = hero, mode = 'sit';
-  function foot(p) { var r = p.getBoundingClientRect(); return [r.left + scrollX + r.width * FEET[0], r.top + scrollY + r.height * FEET[1], r.height]; }
-  function build() {
-    if (bird) return;
-    bird = D.createElement('div'); bird.className = 'pie'; bird.setAttribute('aria-hidden', 'true');
-    Object.keys(PIE).forEach(function (k) { var im = D.createElement('img'); im.src = 'assets/img/magpie-' + PIE[k][0] + '.png'; im.alt = ''; bird.appendChild(im); imgs[k] = im; });
-    B.appendChild(bird);
+  function syncUrl() {
+    var p = new URLSearchParams();
+    if (st.cat) p.set('cat', st.cat);
+    if (st.sub) p.set('subject', st.sub);
+    if (st.q.trim()) p.set('q', st.q.trim());
+    if (st.sort !== 'best') p.set('sort', st.sort);
+    if (st.page > 1) p.set('page', st.page);
+    var s = p.toString();
+    try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); } catch (e) {}
   }
-  function draw(k, x, y, h, flip) {
-    if (shown !== k) { if (shown) imgs[shown].classList.remove('s'); imgs[k].classList.add('s'); shown = k; }
-    var s = PIE[k], hh = h / 1.11 * s[4], w = hh * s[1], im = imgs[k];
-    im.style.width = w.toFixed(1) + 'px';
-    im.style.transformOrigin = (s[2] * w).toFixed(1) + 'px ' + (s[3] * hh).toFixed(1) + 'px';
-    im.style.transform = 'translate3d(' + (x - s[2] * w).toFixed(1) + 'px,' + (y - s[3] * hh).toFixed(1) + 'px,0)' + (flip ? ' scaleX(-1)' : '');
+  function compact(cur, total) {
+    if (total <= 5) return sp.pages(cur, total);
+    var a = cur <= 2 ? [1, 2, 3] : cur >= total - 1 ? [total - 2, total - 1] : [cur - 1, cur, cur + 1];
+    var out = [];
+    if (a[0] > 1) { out.push(1); if (a[0] > 2) out.push('…'); }
+    out = out.concat(a.filter(function (n) { return n < total; }));
+    if (out[out.length - 1] < total - 1) out.push('…');
+    out.push(total);
+    return out;
   }
-  function sitNow(p) {
-    cancelAnimationFrame(raf);
-    hero.classList.toggle('landed', p === hero); shelfP.classList.toggle('landed', p === shelfP);
-    at = p; mode = 'sit';
-    if (bird) { bird.remove(); bird = null; imgs = {}; shown = ''; }
+  var lastPer = perPage();
+  function render(jump) {
+    var items = list(), per = perPage(), total = Math.max(1, Math.ceil(items.length / per));
+    st.page = Math.min(st.page, total);
+    var slice = items.slice((st.page - 1) * per, st.page * per);
+    sp.rack(rackEl, slice.map(function (r) { return r.id; }));
+    rackEl.hidden = !slice.length;
+    empty.hidden = !!slice.length;
+    count.textContent = 'Showing ' + slice.length + ' of ' + items.length;
+    pagesEl.innerHTML = (innerWidth <= 820 ? compact(st.page, total) : sp.pages(st.page, total)).map(function (n) {
+      return n === '…' ? '<span aria-hidden="true">…</span>' : '<button type="button" class="tab" data-page="' + n + '"' + (n === st.page ? ' aria-current="page"' : '') + ' aria-label="Page ' + n + '">' + n + '</button>';
+    }).join('');
+    pagesEl.parentNode.hidden = !slice.length;
+    if (st.page >= total) nextBtn.setAttribute('aria-disabled', 'true'); else nextBtn.removeAttribute('aria-disabled');
+    [].forEach.call(catBox.children, function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cat') === st.cat)); });
+    [].forEach.call(chipBox.children, function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-sub') === st.sub)); });
+    catSel.value = st.cat; subSel.value = st.sub;
+    syncUrl();
+    if (jump) {
+      var top = rackEl.closest('.shop-body').getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 0) - 16;
+      if (scrollY > top) scrollTo(0, top);
+    }
+    if (window.sp && sp.remeasure) sp.remeasure();
   }
-  function fly(to) {
-    var fromEl = at, a = foot(fromEl);
-    fromEl.classList.remove('landed');
-    build(); mode = 'fly'; at = to;
-    var g0 = foot(to), d0 = Math.hypot(g0[0] - a[0], g0[1] - a[1]);
-    var dur = clamp(d0 * 1.15, 850, 1700), t0 = performance.now(), flip = g0[0] < a[0];
-    cancelAnimationFrame(raf);
-    (function step(t) {
-      var k = clamp((t - t0) / dur, 0, 1), e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2, g = foot(to);
-      var lift = Math.min(180, d0 * 0.22), cx = (a[0] + g[0]) / 2, cy = Math.min(a[1], g[1]) - lift;
-      var x = (1 - e) * (1 - e) * a[0] + 2 * (1 - e) * e * cx + e * e * g[0];
-      var y = (1 - e) * (1 - e) * a[1] + 2 * (1 - e) * e * cy + e * e * g[1];
-      var h = a[2] + (g[2] - a[2]) * e;
-      if (k < 1) { draw(k > 0.9 ? 'land' : (Math.floor(t / 105) % 2 ? 'up' : 'down'), x, y, h, flip); raf = requestAnimationFrame(step); }
-      else { sitNow(to); check(); }
-    })(t0);
-  }
-  function want() {
-    return what.getBoundingClientRect().top < innerHeight * 0.62 ? shelfP : hero;
-  }
-  function check() {
-    if (!on || mode === 'fly') return;
-    var w = want();
-    if (w === at) return;
-    if (RM) sitNow(w); else fly(w);
-  }
-
-  var tk = 0;
-  function tick() { if (!tk) tk = requestAnimationFrame(function () { tk = 0; drift(); check(); }); }
-  if (hero && shelfP && what && !B.hasAttribute('data-no-magpie')) {
-    D.addEventListener('sp:landed', function () { if (!on && hero.classList.contains('landed')) { on = true; at = hero; check(); } });
-    if (hero.classList.contains('landed')) { on = true; at = hero; check(); }
-  }
-  addEventListener('scroll', tick, { passive: true });
-  addEventListener('resize', tick);
-  D.addEventListener('sp:remeasure', tick);
-  drift();
+  catBox.addEventListener('click', function (e) {
+    var b = e.target.closest('.shop-cat'); if (!b) return;
+    st.cat = b.getAttribute('data-cat'); st.page = 1; render(true);
+  });
+  chipBox.addEventListener('click', function (e) {
+    var b = e.target.closest('.shop-chip'); if (!b) return;
+    var s = b.getAttribute('data-sub'); st.sub = st.sub === s ? '' : s; st.page = 1; render(true);
+  });
+  catSel.addEventListener('change', function () { if (catSel.value !== st.cat) { st.cat = catSel.value; st.page = 1; render(true); } });
+  subSel.addEventListener('change', function () { if (subSel.value !== st.sub) { st.sub = subSel.value; st.page = 1; render(true); } });
+  var t = 0;
+  search.addEventListener('input', function () { clearTimeout(t); t = setTimeout(function () { st.q = search.value; st.page = 1; render(false); }, 160); });
+  search.closest('form') || search.addEventListener('keydown', function (e) { if (e.key === 'Enter') e.preventDefault(); });
+  sort.addEventListener('change', function () { if (sort.value !== st.sort) { st.sort = sort.value; st.page = 1; render(false); } });
+  pagesEl.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-page]'); if (!b) return;
+    st.page = +b.getAttribute('data-page'); render(true);
+  });
+  nextBtn.addEventListener('click', function () { if (nextBtn.getAttribute('aria-disabled')) return; st.page++; render(true); });
+  addEventListener('resize', function () { var p = perPage(); if (p !== lastPer) { st.page = Math.floor((st.page - 1) * lastPer / p) + 1; lastPer = p; render(false); } });
+  render(false);
 })();
 </script>
 </body>
