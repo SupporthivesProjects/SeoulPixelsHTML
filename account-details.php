@@ -1,10 +1,11 @@
 <?php include 'includes/header.php'; ?>
 
+
 <div id="main" tabindex="-1">
   <section class="acc-hero">
-    <div class="acc-hero-in">
+    <div class="acc-hero-in acc_de_in">
       <div class="acc-copy">
-        <p class="caps acc-who" data-user-name="" data-r="fade">John Smith</p>
+        <p class="caps acc-who" data-r="fade">John Smith</p>
         <h1 class="h1 v" data-l="">
           <span class="ln">
             <span style="--d: 0s;">Account details.</span>
@@ -17,12 +18,12 @@
       </div>
     </div>
   </section>
-  <div class="acc-silk" aria-hidden="true"></div>
-  <section class="acc-body">
+  <div class="acc-silk acc_de_silk" aria-hidden="true"></div>
+  <section class="acc-body acc_de_body">
     <nav class="acc-nav v" aria-label="Account" data-r="fade" style="--d:.2s">
       <div class="acc-head">
-        <b data-user-name="">John Smith</b>
-        <span data-user-email="">test@gmail.com</span>
+        <b>John Smith</b>
+        <span>test@gmail.com</span>
       </div>
       <div class="acc-items">
         <a class="acc-item" href="account-library.html">Library</a>
@@ -167,7 +168,7 @@
               <p class="field-error">Please check this field.</p>
             </div>
           </div>
-          <button class="ink-btn">Save details</button>
+          <button type="button" class="ink-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">Save details</button>
         </form>
         <h2 class="h3" data-r="">Password.</h2>
         <form class="form" id="acc-password" novalidate="" data-r="" style="--d:.1s">
@@ -224,4 +225,22 @@
     </div>
   </section>
 </div>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content acc_de_modal">
+      <img src="./assets/img/modal_accrod top.png" alt="">
+      <div class="acc_de_modal_in">
+        <img src="./assets/img/acc_popup magpie.png" alt="">
+        <div class="acc_de_modal_main">
+          <h2>Details saved.</h2>
+          <p>Your next invoice uses these.</p>
+          <button type="button" class="ink-btn w-100" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <?php include 'includes/footer.php'; ?>
