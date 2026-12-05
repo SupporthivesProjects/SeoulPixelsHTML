@@ -872,7 +872,7 @@
   right: 0;
   top: 33%;
   bottom: 0;
-  background: url(assets/img/paper-grain.svg) 0 0/400px 400px, #c0b8ac;
+  background: url(../img/paper-grain.svg) 0 0/400px 400px, #c0b8ac;
 }
 .ab-shelf > img {
   position: absolute;
@@ -915,6 +915,7 @@
 }
 .ab-rule.v {
   opacity: 0.18;
+  margin: 0px;
 }
 .ab-points {
   list-style: none;
@@ -959,7 +960,7 @@
 .ab-brocade {
   display: block;
   height: 24px;
-  background: url(assets/img/brocade.jpg) 0 0 / auto 24px repeat-x;
+  background: url(../img/brocade.jpg) 0 0 / auto 24px repeat-x;
 }
 .ab-how {
   display: flex;
@@ -1162,6 +1163,7 @@
 @media (max-width: 820px) {
   .ab-hero {
     padding: calc(var(--nav-h) + 40px) 24px 48px;
+    padding-top: 121px;
   }
   .ab-copy {
     gap: 12px;
@@ -1173,6 +1175,7 @@
     font-size: 15px;
     line-height: 1.6;
     max-width: 190px;
+    text-wrap: unset;
   }
   .ab-screen {
     margin-top: 25px;
@@ -1207,6 +1210,7 @@
   .ab-p {
     font-size: 16px;
     line-height: 1.6;
+    text-wrap: unset;
   }
   .ab-brocade {
     height: 14px;
@@ -1237,7 +1241,7 @@
   }
   .ab-who {
     gap: 24px;
-    padding: 40px 24px 72px;
+    padding: 40px 24px 56px;
   }
   .ab-who-intro {
     gap: 24px;
@@ -1687,7 +1691,7 @@ body.pd-none {
   left: 0;
   right: 0;
   height: 30px;
-  background: url(assets/img/brocade.jpg) center/100% 100% no-repeat;
+  background: url(../img/brocade.jpg) center/100% 100% no-repeat;
 }
 .shop-sheet::before {
   top: 0;
