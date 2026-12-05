@@ -6,14 +6,14 @@
   <ol class="cm-steps v" aria-label="Checkout steps" data-r="" style="--d:.45s"><li><b lang="ko" aria-hidden="true">일</b>Cart</li><li aria-current="step"><b lang="ko" aria-hidden="true">이</b>Your details</li><li><b lang="ko" aria-hidden="true">삼</b>Payment</li></ol>
  </section>
  <i class="cm-band" aria-hidden="true"></i>
- <div class="co-body">
+ <div class="co-body w-background">
   <div class="co-main">
-   <div class="co-gate" data-auth="out" data-r="" style="--d:.2s">
+   <!-- <div class="co-gate" data-auth="out" data-r="" style="--d:.2s" hidden>
     <h2 class="h3">Sign in to pay.</h2>
     <p class="lead">Paying needs an account, so everything you buy waits for you in your library.</p>
     <div class="btnrow"><a class="ink-btn" href="log-in.html?next=checkout.html">Sign in</a><a class="ink-btn w" href="sign-up.html?next=checkout.html">Create an account</a></div>
-   </div>
-   <form class="form co-form v" data-auth="in" novalidate="" data-r="" style="--d:.2s">
+   </div> -->
+   <form class="form co-form v" novalidate="" data-r="" style="--d:.2s">
     <h2 class="h3">Your details.</h2>
     <div class="form-row"><div class="field"><label class="field-box"><span class="field-copy"><span class="field-label">Full name</span><input class="field-input" type="text" name="name" value="John Smith" placeholder="John Smith" autocomplete="name" required=""></span></label><p class="field-error">Please check this field.</p></div><div class="field"><label class="field-box"><span class="field-copy"><span class="field-label">Email</span><input class="field-input" type="email" name="email" value="john@example.com" placeholder="john@example.com" autocomplete="email" required=""></span></label><p class="field-error">Please check this field.</p></div></div>
     <div class="form-row"><div class="field"><label class="field-box"><span class="field-copy"><span class="field-label">Phone</span><input class="field-input" type="tel" name="phone" value="+44 7700 900123" placeholder="+44 7700 900123" autocomplete="tel" required=""></span></label><p class="field-error">Please check this field.</p></div><div class="field"><label class="field-box"><span class="field-copy"><span class="field-label">Date of birth</span><input class="field-input" type="text" name="dob" value="12 / 05 / 1990" placeholder="DD / MM / YYYY" autocomplete="bday" required=""></span></label><p class="field-error">Please check this field.</p></div></div>
