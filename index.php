@@ -14,6 +14,7 @@
 </style>
 <!-- Css -->
 <div class="home-page">
+  <div class="door l" aria-hidden="true"><i></i></div><div class="door r" aria-hidden="true"><i></i></div><div class="door-card" aria-hidden="true"><div><i></i><b></b><small></small></div></div>
   <section class="hm-hero" id="hero" aria-labelledby="hm-h1">
     <div class="hm-art">
       <div class="hm-layer hm-back" data-d="0.15" data-p="6" style="background-size: 1584px auto; background-position: 0px -114.5px; transform: translate3d(0px, 0px, 0px) scale(1);"></div>

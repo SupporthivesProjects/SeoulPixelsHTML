@@ -14,9 +14,44 @@
 }
 
 @media only screen and (max-width: 600px) {
+ .cur-cur-btn {
+    padding: 12px 16px 12px 16px;
+}
   .cur-cur-btn{
     display: none;
   }
     
 }
 
+@media only screen and (max-width: 600px) {
+
+    .foot-cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 24px;
+    }
+}
+
+/* l-gin */
+@media only screen and (max-width: 600px) {
+    .auth-login .auth-hero {
+        padding: 24px var(--side, 78px);
+        padding-top: calc(var(--nav-h) + 24px);
+    }
+    .auth-login .auth-hero {
+        padding: 24px var(--side, 78px);
+        padding-top: calc(var(--nav-h) + 24px);
+    }
+    .sign-up-main .auth-hero {
+        padding: 24px var(--side, 78px);
+        padding-top: calc(var(--nav-h) + 24px);
+    }
+    .forgot-password-main .auth-hero {
+        padding: 24px var(--side, 78px);
+        padding-top: calc(var(--nav-h) + 24px);
+    }
+    .new-password-main .auth-hero {
+        padding: 24px var(--side, 78px);
+        padding-top: calc(var(--nav-h) + 24px);
+    }
+}
