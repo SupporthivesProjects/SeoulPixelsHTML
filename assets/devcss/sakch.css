@@ -1,0 +1,6 @@
+.w-background{
+    background: var(--Base-White, #FFF);
+}
+.mb-top-28{
+    margin-top:28px;
+}
