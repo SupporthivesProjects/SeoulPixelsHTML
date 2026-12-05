@@ -16,7 +16,20 @@
 @import url("../../uiframe/css/slick.css");
 @import url("../../uiframe/css/slick-theme.css");
 
+<<<<<<< HEAD
 
+=======
+/* --------- pages CSS --------- */
+@import url("../site-assest/error.css"); 
+@import url("../site-assest/contact.css"); 
+@import url("../site-assest/page.css");
+@import url("../site-assest/site.css"); 
+@import url("../site-assest/home.css"); 
+@import url("../site-assest/account.css"); 
+@import url("../site-assest/commerce.css"); 
+@import url("../site-assest/faq.css"); 
+@import url("../site-assest/shop.css"); 
+>>>>>>> origin/tirthak
 
 /* --------- Developer CSS --------- */
 

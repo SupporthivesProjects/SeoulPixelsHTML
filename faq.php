@@ -1,7 +1,26 @@
 <?php include 'includes/header.php'; ?>
 
+
+      <style>
+
+        .fq-hero {
+          padding-left: 0px;
+          padding-right: 0px;
+          overflow: visible;
+          z-index: unset;
+        }
+        .fq-close {
+          overflow: visible;
+         }
+      </style>
+  
+
+
+  
+  
+
 <div class="fq-page">
-  <section class="fq-hero" aria-labelledby="fq-h">
+  <section class="fq-hero " aria-labelledby="fq-h">
     <div class="fq-copy">
       <h1 class="fq-h1 v" id="fq-h" data-l="">
         <span class="ln">
