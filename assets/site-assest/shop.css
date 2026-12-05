@@ -1,5 +1,4 @@
 
-body{background:#fff}
 .shop-hero{position:relative;background:var(--grey);padding:calc(var(--nav-h) + 93px) var(--g) 53px}
 .shop-sheet{position:relative;display:flex;align-items:center;justify-content:space-between;gap:48px;min-height:374px;padding:30px clamp(40px,7.2%,102px) 30px clamp(40px,7.2%,104px);background:#fff}
 .shop-sheet::before,.shop-sheet::after{content:'';position:absolute;left:0;right:0;height:30px;background:url(../img/brocade.jpg) center/100% 100% no-repeat}
