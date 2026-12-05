@@ -129,7 +129,7 @@
      <div class="menu-lattice" aria-hidden="true"></div>
      <div class="menu-pane">
        <div class="menu-links">
-         <a href="shop.php" data-nav="shop">Shop</a>
+         <a href="shop.php" class="active" data-nav="shop">Shop</a>
          <a href="design-services.php" data-nav="services">Services</a>
          <a href="about.php" data-nav="about">About</a>
          <a href="faq.php" data-nav="faq">FAQ</a>
