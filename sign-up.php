@@ -1,6 +1,6 @@
 <?php include 'includes/header.php'; ?>
 
-<div class="auth" data-kind="sign-up" id="main" tabindex="-1">
+<div class="auth sign-up-main" data-kind="sign-up" id="main" tabindex="-1">
   <section class="auth-hero">
     <div class="auth-copy">
       <h1 class="h1 v" data-l="">
@@ -92,6 +92,23 @@
   <span class="auth-obj r v" data-r="rise" style="--d:.45s" aria-hidden="true">
     <img src="assets/img/pages/sign-up/hopae.png" width="220" height="1560" alt="">
   </span>
+</div>
+
+<div class="pop" data-name="password-updated">
+  <div class="pop-box" role="dialog" aria-modal="true" aria-labelledby="pop-title" tabindex="-1">
+    <svg class="pop-rod" viewBox="0 0 520 74" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0.2 74L260.2 4L520.2 74" vector-effect="non-scaling-stroke"></path>
+      <rect x="256.2" width="8" height="8"></rect>
+    </svg>
+    <div class="pop-paper">
+      <img class="pop-art" alt="Ink painting of a magpie on the roof of a wooden gate beside plum blossom" width="1040" height="587" src="assets/img/popup-password-updated.jpg">
+      <div class="pop-content">
+        <h2 id="pop-title">Password updated</h2>
+        <p>Use the new one next time you sign in.</p>
+        <button type="button" class="ink-btn full" data-pop-close="">Close</button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <?php include 'includes/footer.php'; ?>

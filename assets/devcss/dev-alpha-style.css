@@ -139,3 +139,31 @@
     border:0px;
 }
 
+.dropdown-menu li:first-child {
+    border-top: 0;
+}
+.nav-link {
+    padding: 0 0;
+}
+
+/* ---------login ---------- */
+.auth-login .auth-hero {
+    padding: calc(var(--nav-h) + 62px) var(--g) 89px;
+}
+.auth-login .auth-hero {
+    padding: calc(var(--nav-h) + 62px) var(--g) 89px;
+}
+.sign-up-main .auth-hero {
+    padding: calc(var(--nav-h) + 62px) var(--g) 89px;
+}
+.forgot-password-main .auth-hero {
+    padding: calc(var(--nav-h) + 62px) var(--g) 89px;
+}
+.new-password-main .auth-hero {
+    padding: calc(var(--nav-h) + 62px) var(--g) 89px;
+}
+
+.pop.on{
+    display: block;
+    opacity: 0 !important;
+}
