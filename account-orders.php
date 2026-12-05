@@ -2,9 +2,9 @@
 
 <main id="main" tabindex="-1">
   <section class="acc-hero">
-    <div class="acc-hero-in">
+    <div class="acc-hero-in acc_de_in">
       <div class="acc-copy">
-        <p class="caps acc-who" data-user-name="" data-r="fade">John Smith</p>
+        <p class="caps acc-who" data-r="fade">John Smith</p>
         <h1 class="h1 v" data-l="">
           <span class="ln">
             <span style="--d: 0s;">Orders.</span>
@@ -17,12 +17,12 @@
       </div>
     </div>
   </section>
-  <div class="acc-silk" aria-hidden="true"></div>
-  <section class="acc-body">
+  <div class="acc-silk acc_de_silk" aria-hidden="true"></div>
+  <section class="acc-body acc_li_body">
     <nav class="acc-nav v" aria-label="Account" data-r="fade" style="--d:.2s">
       <div class="acc-head">
-        <b data-user-name="">John Smith</b>
-        <span data-user-email="">test@gmail.com</span>
+        <b>John Smith</b>
+        <span>test@gmail.com</span>
       </div>
       <div class="acc-items">
         <a class="acc-item" href="account-library.html">Library</a>
@@ -31,7 +31,7 @@
         <button type="button" class="acc-item out" data-acc-out="">Log out</button>
       </div>
     </nav>
-    <div class="acc-main">
+    <div class="acc-main acc_o_main">
       <div class="acc-otable" role="table" aria-label="Orders">
         <div class="acc-ohead caps v" role="row" data-r="fade">
           <span class="c-ref" role="columnheader">Order</span>

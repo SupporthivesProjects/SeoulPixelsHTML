@@ -1,0 +1,147 @@
+.acc_de_silk {
+    background: url(../img/acc_detail_bg.png) !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    z-index: 3 !important;
+}
+
+.acc_li_main .acc-rows .acc-row:first-child {
+    border-top: 0px !important;
+}
+
+.acc_li_main .acc-row-top .thumb {
+    padding: 6px !important;
+    background: #fff !important;
+}
+
+.acc_de_modal {
+    display: flex;
+    width: 520px;
+    flex-direction: column;
+    align-items: flex-start;
+    background: transparent;
+    border: 0px;
+}
+
+.acc_de_modal_in {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 4px;
+    border-top: 8px solid #3A2A1E;
+    border-bottom: 8px solid #3A2A1E;
+    background: var(--Base-Off-White, #FAFAFA);
+    box-shadow: 0 30px 60px -20px rgba(28, 31, 31, 0.28);
+    margin-top: -5px;
+}
+
+.acc_de_modal_main {
+    display: flex;
+    padding: 32px 40px 40px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    align-self: stretch;
+    background: #fff;
+}
+
+.acc_de_modal_main h2 {
+    color: var(--brand-ink, #1D201E);
+
+    /* heading / h3 */
+    font-family: "Gowun Batang";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    /* 37.5px */
+    margin-bottom: 0px;
+}
+
+.acc_de_modal_main p {
+    color: var(--brand-text-muted-dark, #383D3A);
+
+    /* body / regular */
+    font-family: "Noto Sans KR";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%;
+    /* 25.6px */
+    margin-bottom: 0px;
+}
+
+
+@media only screen and (max-width: 600px) {
+    .acc_de_in {
+        padding: 0px !important;
+        padding-bottom: 40px !important;
+    }
+
+    .acc_de_body .acc-items {
+        gap: 18px !important;
+    }
+
+    .acc_de_body .acc-main {
+        padding-top: 32px !important;
+    }
+
+    .acc_de_body .acc-dmain .h3 {
+        margin-top: 0px !important;
+    }
+
+    .acc_li_body .acc-items {
+        gap: 18px !important;
+    }
+
+    .acc_li_main .acc-row-top .thumb {
+        padding: 4px !important;
+        background: #fff !important;
+    }
+
+    .acc_o_main .acc-orow:last-child {
+        border-bottom: 0px !important;
+    }
+
+    .acc_de_modal {
+        width: 327px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .acc_de_modal_main {
+        padding: 16px 24px 24px 24px;
+    }
+
+    .acc_de_modal_main h2 {
+        font-size: 24px;
+    }
+
+    .acc_de_modal_main p {
+        font-size: 15px;
+    }
+
+}
+
+@media only screen and (min-width: 780px) and (max-width:991px) {}
+
+@media only screen and (min-width: 992px) and (max-width: 1151px) {}
+
+@media only screen and (min-width: 1152px) and (max-width:1279px) {}
+
+
+@media only screen and (min-width: 1280px) and (max-width:1348px) {}
+
+@media only screen and (min-width: 1349px) and (max-width:1439px) {}
+
+@media only screen and (min-width: 1440px) and (max-width:1499px) {}
+
+@media only screen and (min-width: 1500px) and (max-width:1599px) {}
+
+@media only screen and (min-width: 1600px) and (max-width:1699px) {}
+
+@media only screen and (min-width: 1700px) and (max-width:1799px) {}
+
+@media only screen and (min-width: 1800px) and (max-width:1919px) {}
