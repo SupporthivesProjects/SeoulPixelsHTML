@@ -934,7 +934,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 14px;
+  gap: 17px;
   margin-bottom: 84px;
 }
 .hm-cat-hd h2 {
@@ -1701,22 +1701,22 @@ body[data-page="home"] .foot {
   }
   .hm-cloud .c1 {
     left: -13.33vw;
-    top: -18.67vw;
+    top: -14.67vw;
     width: 69.33vw;
   }
   .hm-cloud .c3 {
     left: 40vw;
-    top: -11.73vw;
+    top: -7.73vw;
     width: 61.33vw;
   }
   .hm-cloud .c5 {
     left: -5.33vw;
-    top: -1.6vw;
+    top: 3.6vw;
     width: 53.33vw;
   }
   .hm-cloud .c6 {
     left: 57.33vw;
-    top: 0.53vw;
+    top: 4.53vw;
     width: 50.67vw;
   }
   .hm-cloud .c2,
@@ -1864,9 +1864,11 @@ body[data-page="home"] .foot {
     margin: 16px auto 0;
   }
   .hm-gallery {
-    padding-bottom: 22px;
+    padding-bottom: 23px;
   }
-
+.hm-faq > h2{
+  text-wrap: unset;
+}
   .hm-steps {
     padding: 40px 0 40px;
     text-align: left;
@@ -2231,7 +2233,7 @@ body[data-page="home"] .foot {
   .hm-shelftop {
     border-top: 1px solid var(--rule);
     border-bottom: 1px solid var(--rule);
-    padding: 14px 24px;
+    padding: 15px 24px;
     --fade: linear-gradient(90deg, #000 calc(100% - 48px), transparent);
     -webkit-mask: var(--fade),
       linear-gradient(#000, #000) top/100% 1px no-repeat,

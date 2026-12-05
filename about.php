@@ -1,5 +1,21 @@
 <?php include 'includes/header.php'; ?>
-
+<!-- Css -->
+<style>
+  section {
+        overflow: visible;
+        z-index: unset;
+  }
+  body{
+      background-color: #FFFFFF;
+}
+  @media only screen and (max-width: 600px) {
+    section {
+        padding: 0px;
+        overflow: visible;
+    }
+  }
+</style>
+<!-- Css -->
 <section class="ab-hero" aria-labelledby="ab-h">
  <div class="ab-copy">
   <h1 class="ab-h1" id="ab-h" data-l><span class="ln"><span>About the studio.</span></span></h1>
