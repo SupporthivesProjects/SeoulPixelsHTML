@@ -1,13 +1,13 @@
 <?php include 'includes/header.php'; ?>
 
-<section class="legal-hero">
+<section class="legal-hero legal-hero1">
  <div class="legal-head">
   <h1 class="h1 v" data-l=""><span class="ln"><span style="--d: 0s;">Privacy policy</span></span></h1>
   <p class="legal-line" data-r="" style="--d:.2s">What we keep about you, why we keep it, and what you can ask us to do with it.</p>
  </div>
  <p class="legal-date v" data-r="fade" style="--d:.35s">Last updated 25 November 2026</p>
 </section>
-<i class="tear down legal-tear" style="--tear:var(--grey)" aria-hidden="true"></i>
+
 <section class="legal-body">
  <div class="legal-rod" aria-hidden="true"><i></i><b></b></div>
  <div class="legal-sheet">
