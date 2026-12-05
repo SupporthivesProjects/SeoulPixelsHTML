@@ -1,0 +1,85 @@
+@media only screen and (max-device-width: 600px) {
+    /* Hero background and bottom torn edge */
+
+.pd-card {
+    width: 100%;
+    max-width: 327px;
+}
+
+    .pd-hero {
+        position: relative;
+        background: var(--grey);
+        padding-bottom: 40px !important;
+    }
+
+    .pd-hero::after {
+        display: block !important;
+        content: "" !important;
+        height: 42px;
+        bottom: -1px;
+        z-index: 5;
+    }
+
+    /* Product details - white section */
+    .pd-details {
+        position: relative;
+        background: #fff;
+        padding-bottom: 55px !important;
+        margin-top: 0 !important;
+    }
+
+    /* Second torn edge - grey transition */
+    .pd-tear-b {
+        display: block !important;
+        position: relative;
+transform: rotate(180deg) !important;
+        margin: 0;
+        z-index: 2;
+    }
+
+    /* Other products */
+    .pd-related {
+        position: relative;
+        background: var(--grey);
+        margin-top: 0 !important;
+    }
+/* SERVICES DESIGN */
+
+.ds-hero{
+    padding-bottom: 70px !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+    
+}
+
+
+@media only screen and (min-device-width: 950px) and (max-device-width: 998px) {}
+
+
+@media only screen and (min-device-width: 1000px) and (max-device-width: 1199px) {}
+
+
+
+@media only screen and (min-device-width: 1200px) and (max-device-width: 1348px) {}
+
+@media only screen and (min-device-width: 1349px) and (max-device-width: 1439px) {}
+
+@media only screen and (min-device-width: 1440px) and (max-device-width: 1499px) {}
+
+@media only screen and (min-device-width: 1500px) and (max-device-width: 1699px) {}
+
+@media only screen and (min-device-width: 1700px) and (max-device-width: 1799px) {}
+
+@media only screen and (min-device-width: 1800px) and (max-device-width: 1919px) {}
+
+@media only screen and (min-device-width: 1920px) and (max-device-width: 1920px) {}

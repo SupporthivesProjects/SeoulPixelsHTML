@@ -8,7 +8,7 @@
           <span style="--d: 0s;">Design services.</span>
         </span>
       </h1>
-      <p class="ds-lead v" data-r="" style="--d:.3s">The people behind the shop take on design work too, from a single screen to a whole store. Brief the studio and you get a scope, a fixed quote and a start date, with no obligation.</p>
+      <p class="ds-lead v " data-r="" style="--d:.3s">The people behind the shop take on design work too, from a single screen to a whole store. Brief the studio and you get a scope, a fixed quote and a start date, with no obligation.</p>
       <div class="btnrow v" data-r="" style="--d:.45s">
         <a class="ink-btn r ds-start" href="#enquiry" data-no-transition="">Start an enquiry</a>
       </div>
@@ -274,67 +274,7 @@
     </form>
   </section>
 </div>
-<script>
-(function () {
-  var slug = new URLSearchParams(location.search).get('service');
-  var sel = document.querySelector('.ds-form select[name="service"]');
-  var target = slug && document.getElementById(slug);
-  function preselect() { if (target && sel) { sel.value = slug; sel.dispatchEvent(new Event('change')); } }
-  preselect();
-  var start = document.querySelector('.ds-start');
-  function bez(t) {
-    var a = 0, b = 1, x, u, i;
-    for (i = 0; i < 24; i++) { u = (a + b) / 2; x = 3 * u * (1 - u) * (1 - u) * .65 + 3 * u * u * (1 - u) * .2 + u * u * u; if (x < t) a = u; else b = u; }
-    u = (a + b) / 2;
-    return 3 * u * u * (1 - u) + u * u * u;
-  }
-  var glide = 0;
-  function stopGlide() { if (glide) { cancelAnimationFrame(glide); glide = 0; } }
-  ['touchstart', 'wheel', 'keydown'].forEach(function (ev) { addEventListener(ev, stopGlide, { passive: true }); });
-  function jump(el) {
-    var navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 0;
-    var to = Math.max(0, Math.min(el.getBoundingClientRect().top + scrollY - navH, document.documentElement.scrollHeight - innerHeight));
-    var reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
-    if (innerWidth > 820 || reduce) { scrollTo({ top: to, behavior: reduce ? 'auto' : 'smooth' }); return; }
-    stopGlide();
-    var from = scrollY, d = to - from, dur = Math.max(700, Math.min(1400, Math.abs(d) * .35)), t0 = performance.now();
-    (function step(t) {
-      var k = Math.min(1, (t - t0) / dur);
-      scrollTo(0, from + d * bez(k));
-      glide = k < 1 ? requestAnimationFrame(step) : 0;
-    })(t0);
-  }
-  start.addEventListener('click', function (e) { e.preventDefault(); jump(document.getElementById('enquiry')); });
-  var frames = [].slice.call(document.querySelectorAll('.ds-img'));
-  var still = matchMedia('(prefers-reduced-motion:reduce)');
-  var queued = 0;
-  function drift() {
-    queued = 0;
-    if (still.matches) return;
-    var vh = innerHeight;
-    frames.forEach(function (f) {
-      var r = f.getBoundingClientRect();
-      if (r.bottom < -40 || r.top > vh + 40) return;
-      var p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2);
-      p = Math.max(-1, Math.min(1, p));
-      f.firstElementChild.style.transform = 'translate3d(0,' + (-p * r.height * 0.085).toFixed(2) + 'px,0)';
-    });
-  }
-  function queue() { if (!queued) queued = requestAnimationFrame(drift); }
-  var seen = [], loop = 0;
-  function run() { drift(); loop = seen.length && !still.matches ? requestAnimationFrame(run) : 0; }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { var i = seen.indexOf(e.target); if (e.isIntersecting) { if (i < 0) seen.push(e.target); } else if (i > -1) seen.splice(i, 1); });
-      if (seen.length && !loop && !still.matches && matchMedia('(pointer:coarse)').matches) loop = requestAnimationFrame(run);
-    }, { rootMargin: '40px 0px' });
-    frames.forEach(function (f) { io.observe(f); });
-  }
-  addEventListener('scroll', queue, { passive: true });
-  addEventListener('resize', queue);
-  document.addEventListener('sp:remeasure', queue);
-  queue();
-  if (target) document.addEventListener('sp:go', function once() { document.removeEventListener('sp:go', once); setTimeout(function () { jump(target); }, 300); });
-})();
-</script>
+
 <?php include 'includes/footer.php'; ?>
+
+

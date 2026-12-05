@@ -1,0 +1,71 @@
+
+/* Torn paper transition at the bottom of hero */
+.pd-card {
+    width: calc(100% + 165px);
+}
+.pd-lead{
+    text-wrap: pretty;
+}
+
+.pd-rule {
+    height: 2px;
+}
+
+.pd-hero {
+    position: relative;
+    background: var(--grey);
+    padding-bottom: 82px;
+}
+
+.pd-hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 115px;
+    background: #fff;
+    clip-path: polygon(
+        0 30%, 3% 42%, 6% 52%, 9% 48%,
+        12% 65%, 16% 55%, 19% 72%, 23% 52%,
+        27% 63%, 31% 45%, 35% 60%, 39% 38%,
+        43% 55%, 47% 42%, 51% 65%, 55% 48%,
+        59% 62%, 63% 40%, 67% 58%, 71% 45%,
+        75% 65%, 79% 48%, 83% 60%, 87% 38%,
+        91% 53%, 95% 42%, 100% 32%,
+        100% 100%, 0 100%
+    );
+    z-index: 5;
+    pointer-events: none;
+}
+
+.pd-details{
+    padding-bottom: 196px;
+    margin-top:-1px;
+}
+
+/* Second torn edge - Figma alignment */
+.pd-tear-b {
+    transform: rotate(360deg) !important;
+    transform-origin: center center;
+    position: relative;
+    z-index: 2;
+}
+
+.pd-related {
+    position: relative;
+    margin-top: 0;
+    background: var(--grey);
+}
+
+.pd-rule{
+    margin: 0;
+}
+
+.ln{
+    padding: 0;
+}
+
+.ds-lead{
+        text-wrap: wrap;
+}

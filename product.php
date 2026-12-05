@@ -13,12 +13,15 @@
           <a class="pd-cat" href="shop.html?cat=templates">Templates</a>
           <i aria-hidden="true"></i>
           <span class="pd-crumb-title" aria-current="page">Web Icons Pack</span>
+          
         </nav>
         <h1 class="pd-title v" id="pd-h" data-l="">
           <span class="ln">
             <span class="pd-name" style="--d: 0s;">Web Icons Pack</span>
           </span>
+         
         </h1>
+         <p class="pd-lead">Professional graphics without hiring a designer or learning a heavy editor.</p>
         <hr class="pd-rule">
         <div class="pd-buy">
           <span class="pd-price" data-price="117">€20.87</span>
@@ -234,54 +237,7 @@
         </b>View all products </a>
     </section>
   </div>
-  <section class="pd-missing" hidden="" aria-labelledby="pd-miss-h">
-    <div class="pd-miss-copy">
-      <h2 class="pd-miss-h" id="pd-miss-h">404 error.</h2>
-      <p class="lead">The page you asked for is not here.</p>
-      <div class="btnrow">
-        <a class="ink-btn" href="shop.html">Back to the shop</a>
-        <a class="ink-btn r" href="index.html">Go home</a>
-      </div>
-    </div>
-  </section>
+
 </div>
-<script>
-(function () {
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var q = new URLSearchParams(location.search);
-  var id = (q.get('id') || '122').replace(/\D/g, '');
-  if (id.length && id.length < 3) id = ('00' + id).slice(-3);
-  var r = sp.get(id);
-  if (!r) {
-    $('.pd-found').hidden = true;
-    $('.pd-missing').hidden = false;
-    document.body.classList.add('pd-none');
-    document.title = 'Product not found · Seoulpixel';
-    return;
-  }
-  var cat = sp.catalogue.categories.filter(function (c) { return c.name === r.cat; })[0];
-  var LEAD = { '122': 'Professional graphics without hiring a designer or learning a heavy editor.' };
-  document.title = r.title + ' · Seoulpixel';
-  $('.pd-cover').innerHTML = sp.cover(id).replace(' loading="lazy"', '');
-  var catLink = $('.pd-cat');
-  catLink.textContent = r.cat;
-  catLink.href = 'shop.html?cat=' + cat.slug;
-  $('.pd-crumb-title').textContent = r.title;
-  $('.pd-name').textContent = r.title;
-  var lead = $('.pd-lead');
-  if (LEAD[id]) lead.textContent = LEAD[id]; else lead.remove();
-  if (!LEAD[id]) $('.pd-p1').textContent = 'Made for designers and small teams who would rather not start from a blank canvas. Buy it once and it stays in your library.';
-  $('.pd-price').setAttribute('data-price', id);
-  var add = $('.pd-add');
-  add.setAttribute('data-add', id);
-  add.setAttribute('aria-label', 'Add ' + r.title + ' to cart');
-  var all = sp.catalogue.resources.filter(function (x) { return x.id !== id; });
-  var same = all.filter(function (x) { return x.cat === r.cat; }).sort(function (a, b) { return a.rank - b.rank; });
-  var rest = all.filter(function (x) { return x.cat !== r.cat; }).sort(function (a, b) { return a.rank - b.rank; });
-  var rel = same.slice(0, 4);
-  rel = rel.concat(rest.slice(0, 4 - rel.length));
-  $('.pd-rel-cards').innerHTML = rel.map(function (x, i) { return sp.card(x.id).replace('class="pcard"', 'class="pcard" style="--d:' + (i * 0.14) + 's"'); }).join('');
-  sp.reveal($('main'));
-})();
-</script>
+
 <?php include 'includes/footer.php'; ?>
